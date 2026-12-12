@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Başarısız Yazar</title>
+  <style>
+    :root {
+      --bg: #111317;
+      --surface: #181b21;
+      --surface-2: #20242c;
+      --text: #e6e8ec;
+      --muted: #9aa1ae;
+      --accent: #c89d54;
+      --border: #2b303b;
+      --font-size: 18px;
+      --line-height: 1.8;
+    }
+
+    html[data-theme="light"] {
+      --bg: #f6f5f2;
+      --surface: #ffffff;
+      --surface-2: #efede8;
+      --text: #1b1d21;
+      --muted: #5d6470;
+      --accent: #8f621e;
+      --border: #dcd8cf;
+    }
+
+    html[data-theme="sepia"] {
+      --bg: #efe6d5;
+      --surface: #f7f0e3;
+      --surface-2: #e6dcc8;
+      --text: #2e2418;
+      --muted: #6e5d49;
+      --accent: #7c4d12;
+      --border: #d5c7ae;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: inline-block;
+      transition: color 0.2s ease;
+    }
+
+    .brand h1:hover {
+      color: var(--accent);
+    }
+
+    .brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    button, .btn, select.chapter-jump {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+      transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+    }
+
+    button:hover, .btn:hover, select.chapter-jump:hover { border-color: var(--accent); }
+    button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    button.active-mode {
+      border-color: var(--accent);
+      background: rgba(200, 157, 84, 0.18);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #111;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-continue {
+      background: rgba(200, 157, 84, 0.16);
+      color: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-continue:hover {
+      background: var(--accent);
+      color: #111;
+    }
+
+    .schedule-bar {
+      margin-top: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .series-filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .series-btn {
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .series-btn.active {
+      background: #f5c85c;
+      color: #111;
+      border-color: #f5c85c;
+      font-weight: 700;
+    }
+
+    .schedule-note {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    body.focus-mode header,
+    body.focus-mode .schedule-bar {
+      display: none;
+    }
+
+    body.focus-mode .reader-view {
+      margin-top: 0;
+    }
+
+    .section-title {
+      margin: 28px 0 14px;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+
+    .book-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .book-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .book-cover {
+      height: 190px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      transition: height 0.28s ease;
+    }
+
+    .book-cover.has-image {
+      background: #0c0e12;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+    }
+
+    .book-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+      transition: transform 0.28s ease;
+      display: block;
+    }
+
+    .book-cover.has-image:hover {
+      height: 340px;
+    }
+
+    .book-cover.has-image:hover .book-cover-img {
+      transform: scale(1.03);
+    }
+
+    .book-cover.has-image .book-title-overlay {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 24px 14px 12px;
+      background: linear-gradient(to top, rgba(10, 12, 16, 0.88), rgba(10, 12, 16, 0));
+      transition: opacity 0.22s ease;
+    }
+
+    .book-cover.has-image:hover .book-title-overlay {
+      opacity: 0.15;
+    }
+
+    .book-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      z-index: 2;
+    }
+
+    .book-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .book-meta { font-size: 0.82rem; color: var(--muted); }
+
+    .book-summary {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .book-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .detail-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 18px;
+    }
+
+    .book-detail, .reader-view {
+      display: none;
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .detail-hero {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 24px;
+      align-items: start;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 720px) {
+      .detail-hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .detail-cover-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px;
+      overflow: hidden;
+    }
+
+    .detail-cover-img {
+      width: 100%;
+      max-height: 360px;
+      border-radius: 8px;
+      display: none;
+      object-fit: contain;
+      transition: transform 0.28s ease;
+    }
+
+    .detail-cover-box:hover .detail-cover-img {
+      transform: scale(1.04);
+    }
+
+    .detail-info h2 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+    }
+
+    .detail-info p {
+      line-height: 1.65;
+      margin: 14px 0 0;
+    }
+
+    .chapter-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .chapter-list-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .chapter-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .chapter-item:hover { border-color: var(--accent); }
+
+    .chapter-item.last-read {
+      border-color: rgba(245, 200, 92, 0.72);
+      background: linear-gradient(90deg, rgba(245, 200, 92, 0.14), rgba(245, 200, 92, 0.04));
+      box-shadow: 0 0 18px rgba(245, 200, 92, 0.2), inset 0 0 10px rgba(245, 200, 92, 0.08);
+    }
+
+    .chapter-item.last-read .last-read-tag {
+      color: #f5c85c;
+      font-weight: 600;
+    }
+
+    .reader-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.015);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    html[data-theme="light"] .control-group,
+    html[data-theme="sepia"] .control-group {
+      background: rgba(0, 0, 0, 0.025);
+      border-color: var(--border);
+    }
+
+    .control-group.chapter-group {
+      flex: 1 1 320px;
+      justify-content: center;
+    }
+
+    .reader-controls .progress-pill {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(200, 157, 84, 0.12);
+      border: 1px solid rgba(200, 157, 84, 0.35);
+    }
+
+    .reader-content {
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .reader-content p {
+      margin: 0 0 1.2em;
+      text-indent: 1.5em;
+    }
+
+    .page-indicator {
+      text-align: center;
+      font-family: sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .reader-nav {
+      max-width: 720px;
+      margin: 28px auto 0;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    select.chapter-jump {
+      flex: 1 1 180px;
+      max-width: 260px;
+      min-width: 0;
+      text-overflow: ellipsis;
+    }
+
+    .side-rail {
+      position: fixed;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 8px;
+      border-radius: 16px;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    .side-rail.visible {
+      display: flex;
+    }
+
+    @media (max-width: 1180px) {
+      .side-rail.visible {
+        display: none;
+      }
+    }
+
+    .side-percent {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      user-select: none;
+    }
+
+    .side-track {
+      width: 6px;
+      height: 150px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .side-fill {
+      width: 100%;
+      height: 0%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--accent), #e6be78);
+      transition: height 0.1s linear;
+    }
+
+    .side-btn {
+      padding: 7px 8px;
+      font-size: 0.72rem;
+      border-radius: 8px;
+      line-height: 1.15;
+      text-align: center;
+      justify-content: center;
+      min-width: 48px;
+    }
+
+    .site-footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-link {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-decoration: underline;
+    }
+
+    .footer-link:hover {
+      color: var(--accent);
+    }
+
+    .age-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(8, 10, 14, 0.88);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .age-modal-backdrop.open {
+      display: flex;
+    }
+
+    .age-modal {
+      width: 100%;
+      max-width: 480px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid #d9534f;
+      border-radius: 14px;
+      padding: 24px 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      text-align: left;
+    }
+
+    .age-badge {
+      display: inline-block;
+      background: rgba(217, 83, 79, 0.16);
+      color: #ff8a87;
+      border: 1px solid rgba(217, 83, 79, 0.45);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .age-modal h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+    }
+
+    .age-modal p {
+      margin: 0 0 18px;
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--text);
+    }
+
+    .age-modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .age-modal-actions button {
+      flex: 1 1 180px;
+      justify-content: center;
+      padding: 11px 14px;
+      font-size: 0.9rem;
+    }
+
+    .age-blocked-msg {
+      display: none;
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 8px;
+      background: rgba(217, 83, 79, 0.14);
+      border: 1px solid rgba(217, 83, 79, 0.45);
+      color: #ff9c99;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="age-modal-backdrop" id="ageModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="ageModalTitle">
+    <div class="age-modal">
+      <span class="age-badge">+18 UYARISI</span>
+      <h2 id="ageModalTitle">Yaş Doğrulama ve İçerik Uyarısı</h2>
+      <p>
+        Bütün karakterler ve olaylar kurgusaldır. Bu eser 18 yaşından küçük okurlar için uygun değildir; yoğun şiddet, kan, vahşet, işkence ve yetişkinlere yönelik cinsel içerikler barındırabilir. Devam ederek 18 yaşınızı doldurduğunuzu ve bu unsurları kabul ettiğinizi beyan edersiniz.
+      </p>
+      <div class="age-modal-actions">
+        <button type="button" class="btn-primary" onclick="confirmAge()">18 Yaşındayım — Devam Et</button>
+        <button type="button" onclick="denyAge()">18 Yaşından Küçüğüm — Çık</button>
+      </div>
+      <div class="age-blocked-msg" id="ageBlockedMsg">
+        Bu site 18 yaşından küçük okurlar için uygun değildir. Lütfen sayfadan ayrılınız.
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1 id="siteTitle" onclick="showHome()" title="Ana sayfaya dön">Başarısız Yazar</h1>
+        <p id="siteSubtitle"></p>
+      </div>
+      <div class="top-actions">
+        <button onclick="setTheme('dark')">Koyu</button>
+        <button onclick="setTheme('light')">Açık</button>
+        <button onclick="setTheme('sepia')">Sepya</button>
+        <a id="igLink" class="btn btn-primary" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </header>
+
+    <div class="schedule-bar" id="scheduleBar">
+      <div class="series-filter-group" id="seriesFilterGroup"></div>
+      <span class="schedule-note" id="scheduleNote"></span>
+    </div>
+
+    <main id="homeView">
+      <div class="section-title">
+        <span>Yayınlanan Kitaplar &amp; Seriler</span>
+        <span class="muted" id="bookCount" style="font-size: 0.88rem;"></span>
+      </div>
+      <div class="books-grid" id="booksGrid"></div>
+    </main>
+
+    <section class="book-detail" id="bookDetailView">
+      <button onclick="showHome()">← Tüm Kitaplara Dön</button>
+      <div class="detail-hero">
+        <div class="detail-cover-box" id="detailCoverBox">
+          <img id="detailCoverImg" class="detail-cover-img" alt="Kitap kapağı" />
+        </div>
+        <div class="detail-info">
+          <h2 id="detailTitle"></h2>
+          <div class="book-meta" id="detailMeta"></div>
+          <p id="detailSummary"></p>
+          <div class="detail-actions">
+            <button class="btn-primary" id="startReadingBtn">İlk Bölümden Başla</button>
+            <button class="btn-continue" id="continueDetailBtn" style="display:none;">Kaldığın Yerden Devam Et</button>
+          </div>
+        </div>
+      </div>
+      <div class="chapter-list" id="chapterList"></div>
+    </section>
+
+    <section class="reader-view" id="readerView">
+      <div class="reader-controls">
+        <div class="controls-row">
+          <div class="control-group">
+            <button onclick="showHome()">Ana Sayfa</button>
+            <button id="backToBookBtn">Kitaba Dön</button>
+          </div>
+
+          <div class="control-group chapter-group">
+            <button id="topPrevChapterBtn" onclick="openChapter(currentChapterIndex - 1, 0)" title="Önceki bölüm">← Önceki Bölüm</button>
+            <select id="topChapterSelect" class="chapter-jump" title="Bölüm seç" onchange="openChapter(Number(this.value), 0)"></select>
+            <button id="topNextChapterBtn" onclick="openChapter(currentChapterIndex + 1, 0)" title="Sonraki bölüm">Sonraki Bölüm →</button>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <div class="control-group">
+            <button onclick="changeFontSize(-2)" title="Yazı boyutunu küçült">A-</button>
+            <button onclick="changeFontSize(2)" title="Yazı boyutunu büyüt">A+</button>
+            <button id="lineSpacingBtn" onclick="cycleLineSpacing()" title="Satır aralığını değiştir">Satır: 1.8x</button>
+            <button id="focusModeBtn" onclick="toggleFocusMode()" title="Odak modu">Odak</button>
+          </div>
+
+          <div class="control-group">
+            <button onclick="setTheme('dark')">Koyu</button>
+            <button onclick="setTheme('light')">Açık</button>
+            <button onclick="setTheme('sepia')">Sepya</button>
+          </div>
+
+          <span class="progress-pill" id="readProgressPill">İlerleme: %0</span>
+        </div>
+      </div>
+
+      <div class="reader-content">
+        <div class="book-meta" id="readerBookTitle"></div>
+        <h2 id="readerChapterTitle" style="margin: 6px 0 16px;"></h2>
+        <div class="page-indicator" id="pageIndicator" style="display:none;"></div>
+        <div id="readerBody"></div>
+        <div class="reader-nav">
+          <button id="prevBtn">← Önceki</button>
+          <select id="chapterSelect" class="chapter-jump" title="Bölüm seç" onchange="openChapter(Number(this.value), 0)"></select>
+          <button class="btn-primary" id="nextBtn">Sonraki →</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>Tüm karakterler ve olaylar kurgusaldır (+18).</span>
+      <button type="button" class="footer-link" onclick="openAgeModal()">+18 İçerik Uyarısı</button>
+    </footer>
+  </div>
+
+  <aside class="side-rail" id="sideRail" aria-label="Bölüm okuma çubuğu">
+    <span class="side-percent" id="sideChapterPercent">0%</span>
+    <div class="side-track" title="Bölümdeki okuma oranı">
+      <div class="side-fill" id="sideChapterFill"></div>
+    </div>
+    <button type="button" class="side-btn" onclick="scrollToReaderTop()" title="Bölümün başına git">↑ Başa</button>
+    <button type="button" class="side-btn" onclick="showHome()" title="Ana sayfaya dön">Ana<br>Sayfa</button>
+  </aside>
+
+  <script src="veri.js"></script>
+  <script>
+    const PROGRESS_KEY = "by_reading_progress_v1";
+    const AGE_VERIFIED_KEY = "by_age_verified_v1";
+    const ALL_SERIES_LABEL = "Hepsi";
+    const LINE_SPACINGS = [1.55, 1.8, 2.05];
+    let currentBookId = null;
+    let currentChapterIndex = 0;
+    let currentPageIndex = 0;
+    let chapterPages = [];
+    let fontSize = 18;
+    let lineSpacingIdx = 1;
+    let focusMode = false;
+    let selectedSeries = ALL_SERIES_LABEL;
+
+    function openAgeModal() {
+      const backdrop = document.getElementById("ageModalBackdrop");
+      const blocked = document.getElementById("ageBlockedMsg");
+      if (blocked) blocked.style.display = "none";
+      if (backdrop) backdrop.classList.add("open");
+      document.body.classList.add("modal-open");
+    }
+
+    function confirmAge() {
+      localStorage.setItem(AGE_VERIFIED_KEY, "1");
+      const backdrop = document.getElementById("ageModalBackdrop");
+      if (backdrop) backdrop.classList.remove("open");
+      document.body.classList.remove("modal-open");
+    }
+
+    function denyAge() {
+      localStorage.removeItem(AGE_VERIFIED_KEY);
+      const blocked = document.getElementById("ageBlockedMsg");
+      if (blocked) blocked.style.display = "block";
+    }
+
+    function checkAgeVerification() {
+      if (localStorage.getItem(AGE_VERIFIED_KEY) !== "1") {
+        openAgeModal();
+      }
+    }
+
+    function getBookSeriesName(book) {
+      const s = (book.seri || "").trim();
+      return s || "Genel";
+    }
+
+    function getAllSeries() {
+      const seen = new Set();
+      const list = [];
+      (KITAPLAR || []).forEach((book) => {
+        const s = getBookSeriesName(book);
+        if (!seen.has(s)) {
+          seen.add(s);
+          list.push(s);
+        }
+      });
+      return [ALL_SERIES_LABEL, ...list];
+    }
+
+    function renderSeriesFilter() {
+      const group = document.getElementById("seriesFilterGroup");
+      if (!group) return;
+      const categories = getAllSeries();
+      if (!categories.includes(selectedSeries)) {
+        selectedSeries = ALL_SERIES_LABEL;
+      }
+
+      group.innerHTML = "";
+      categories.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "series-btn" + (cat === selectedSeries ? " active" : "");
+        btn.textContent = cat;
+        btn.onclick = () => {
+          selectedSeries = cat;
+          renderSeriesFilter();
+          renderBooks();
+        };
+        group.appendChild(btn);
+      });
+    }
+
+    function loadAllProgress() {
+      try {
+        return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function getBookProgress(bookId) {
+      const all = loadAllProgress();
+      const prog = all[bookId];
+      const book = KITAPLAR.find((b) => b.id === bookId);
+      if (!prog || !book || !book.bolumler.length) return null;
+
+      const chIdx = Math.max(0, Math.min(Number(prog.chapterIndex) || 0, book.bolumler.length - 1));
+      const pages = splitIntoPages(book.bolumler[chIdx].metin || []);
+      const maxPage = Math.max(0, pages.length - 1);
+      const pgIdx = Math.max(0, Math.min(Number(prog.pageIndex) || 0, maxPage));
+
+      return {
+        chapterIndex: chIdx,
+        pageIndex: pgIdx,
+        chapterTitle: book.bolumler[chIdx].baslik || `Bölüm ${chIdx + 1}`,
+        totalPages: Math.max(1, pages.length)
+      };
+    }
+
+    function saveBookProgress(bookId, chapterIndex, pageIndex) {
+      const all = loadAllProgress();
+      all[bookId] = {
+        chapterIndex,
+        pageIndex,
+        updatedAt: Date.now()
+      };
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+    }
+
+    function updateReadProgressPill() {
+      const pill = document.getElementById("readProgressPill");
+      if (!pill) return;
+      const readerEl = document.getElementById("readerView");
+      if (!readerEl || readerEl.style.display === "none") return;
+
+      const book = KITAPLAR.find((b) => b.id === currentBookId);
+      const totalCh = book && book.bolumler ? book.bolumler.length : 1;
+      const chapterFraction = (currentPageIndex + 1) / Math.max(1, chapterPages.length);
+      const overallPercent = Math.min(
+        100,
+        Math.max(1, Math.round(((currentChapterIndex + chapterFraction) / Math.max(1, totalCh)) * 100))
+      );
+      pill.textContent = `İlerleme: %${overallPercent}`;
+    }
+
+    function updateSideRail() {
+      const rail = document.getElementById("sideRail");
+      const readerEl = document.getElementById("readerView");
+      const isReading = readerEl && readerEl.style.display !== "none";
+
+      if (!isReading) {
+        rail.classList.remove("visible");
+        return;
+      }
+      rail.classList.add("visible");
+
+      const bodyEl = document.getElementById("readerBody");
+      if (!bodyEl) return;
+
+      const rect = bodyEl.getBoundingClientRect();
+      const viewportH = window.innerHeight || 1;
+      const totalDist = rect.height - viewportH * 0.4;
+
+      let ratio = 0;
+      if (totalDist <= 0) {
+        ratio = rect.bottom <= viewportH ? 1 : 0;
+      } else {
+        const scrolledPastTop = Math.max(0, -rect.top + viewportH * 0.15);
+        ratio = Math.min(1, Math.max(0, scrolledPastTop / totalDist));
+      }
+
+      const pct = Math.round(ratio * 100);
+      const pctEl = document.getElementById("sideChapterPercent");
+      const fillEl = document.getElementById("sideChapterFill");
+      if (pctEl) pctEl.textContent = `%${pct}`;
+      if (fillEl) fillEl.style.height = `${pct}%`;
+    }
+
+    function scrollToReaderTop() {
+      const readerEl = document.getElementById("readerView");
+      const targetY = readerEl ? Math.max(0, readerEl.offsetTop - 12) : 0;
+      window.scrollTo({ top: targetY, behavior: "smooth" });
+    }
+
+    function applyLineSpacing() {
+      const val = LINE_SPACINGS[lineSpacingIdx] || 1.8;
+      document.documentElement.style.setProperty("--line-height", String(val));
+      const btn = document.getElementById("lineSpacingBtn");
+      if (btn) btn.textContent = `Satır: ${val}x`;
+      localStorage.setItem("by_line_spacing_idx", String(lineSpacingIdx));
+    }
+
+    function cycleLineSpacing() {
+      lineSpacingIdx = (lineSpacingIdx + 1) % LINE_SPACINGS.length;
+      applyLineSpacing();
+    }
+
+    function applyFocusMode() {
+      document.body.classList.toggle("focus-mode", focusMode);
+      const btn = document.getElementById("focusModeBtn");
+      if (btn) btn.classList.toggle("active-mode", focusMode);
+    }
+
+    function toggleFocusMode() {
+      focusMode = !focusMode;
+      applyFocusMode();
+      localStorage.setItem("by_focus_mode", focusMode ? "1" : "0");
+    }
+
+    function continueBook(bookId) {
+      const prog = getBookProgress(bookId);
+      currentBookId = bookId;
+      if (prog) {
+        openChapter(prog.chapterIndex, prog.pageIndex);
+      } else {
+        openChapter(0, 0);
+      }
+    }
+
+    function setTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      localStorage.setItem("by_theme", theme);
+    }
+
+    function changeFontSize(delta) {
+      fontSize = Math.min(28, Math.max(14, fontSize + delta));
+      document.documentElement.style.setProperty("--font-size", fontSize + "px");
+      localStorage.setItem("by_fontsize", fontSize);
+    }
+
+    function init() {
+      const savedTheme = localStorage.getItem("by_theme");
+      if (savedTheme) setTheme(savedTheme);
+
+      const savedSize = localStorage.getItem("by_fontsize");
+      if (savedSize) {
+        fontSize = Number(savedSize);
+        document.documentElement.style.setProperty("--font-size", fontSize + "px");
+      }
+
+      const savedSpacing = Number(localStorage.getItem("by_line_spacing_idx"));
+      if (!Number.isNaN(savedSpacing) && savedSpacing >= 0 && savedSpacing < LINE_SPACINGS.length) {
+        lineSpacingIdx = savedSpacing;
+      }
+      applyLineSpacing();
+
+      focusMode = localStorage.getItem("by_focus_mode") === "1";
+      applyFocusMode();
+
+      document.getElementById("siteTitle").textContent = SITE_CONFIG.mahlas;
+      document.getElementById("siteSubtitle").textContent = SITE_CONFIG.altBaslik;
+      document.getElementById("scheduleNote").textContent = SITE_CONFIG.programNotu || "";
+
+      const igLink = document.getElementById("igLink");
+      igLink.href = SITE_CONFIG.instagramUrl;
+      igLink.textContent = SITE_CONFIG.instagramLabel;
+
+      window.addEventListener("scroll", updateSideRail, { passive: true });
+      window.addEventListener("resize", updateSideRail, { passive: true });
+
+      renderSeriesFilter();
+      renderBooks();
+      updateSideRail();
+      checkAgeVerification();
+    }
+
+    function renderBooks() {
+      const grid = document.getElementById("booksGrid");
+      const filtered = (KITAPLAR || []).filter((book) => {
+        if (selectedSeries === ALL_SERIES_LABEL) return true;
+        return getBookSeriesName(book) === selectedSeries;
+      });
+
+      document.getElementById("bookCount").textContent = filtered.length + " kitap";
+      grid.innerHTML = "";
+
+      filtered.forEach((book) => {
+        const hasImage = Boolean(book.kapakGorsel && book.kapakGorsel.trim());
+        const safeCover = hasImage ? book.kapakGorsel.trim().replace(/"/g, "&quot;") : "";
+        const fallbackBg = `background: linear-gradient(135deg, ${book.kapakRenk || "#2a2f3a"}, #0f1115);`;
+        const prog = getBookProgress(book.id);
+
+        const card = document.createElement("div");
+        card.className = "book-card";
+        card.onclick = () => openBook(book.id);
+        card.innerHTML = `
+          <div class="book-cover ${hasImage ? "has-image" : ""}" style="${hasImage ? "" : fallbackBg}">
+            <span class="book-badge">${book.durum}</span>
+            ${hasImage
+              ? `<img class="book-cover-img" src="${safeCover}" alt="${book.baslik}" onerror="this.style.display='none'; this.parentElement.classList.remove('has-image'); this.parentElement.style.cssText='${fallbackBg}';" />
+                 <div class="book-title-overlay"><strong style="font-size: 1.15rem;">${book.baslik}</strong></div>`
+              : `<strong style="font-size: 1.15rem;">${book.baslik}</strong>`
+            }
+          </div>
+          <div class="book-body">
+            <div class="book-meta">${book.tur} • Toplam Bölüm: ${book.bolumler.length}</div>
+            <p class="book-summary">${book.ozet}</p>
+            <div class="book-footer">
+              <span>${prog ? `Kaldığın yer: Böl. ${prog.chapterIndex + 1} • S.${prog.pageIndex + 1}` : book.program}</span>
+              <div class="card-actions">
+                ${prog ? `<button type="button" class="btn-continue" onclick="event.stopPropagation(); continueBook('${book.id}')">Kaldığın Yerden Devam Et</button>` : ""}
+                <button type="button" onclick="event.stopPropagation(); openBook('${book.id}')">Aç →</button>
+              </div>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function showHome() {
+      document.getElementById("homeView").style.display = "block";
+      document.getElementById("bookDetailView").style.display = "none";
+      document.getElementById("readerView").style.display = "none";
+      updateSideRail();
+      renderSeriesFilter();
+      renderBooks();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openBook(bookId) {
+      const book = KITAPLAR.find((b) => b.id === bookId);
+      if (!book) return;
+      currentBookId = bookId;
+
+      document.getElementById("homeView").style.display = "none";
+      document.getElementById("readerView").style.display = "none";
+      document.getElementById("bookDetailView").style.display = "block";
+      updateSideRail();
+
+      const coverBox = document.getElementById("detailCoverBox");
+      const detailImg = document.getElementById("detailCoverImg");
+      if (book.kapakGorsel && book.kapakGorsel.trim()) {
+        detailImg.src = book.kapakGorsel.trim();
+        detailImg.style.display = "block";
+        coverBox.style.display = "block";
+        detailImg.onerror = () => {
+          detailImg.style.display = "none";
+          coverBox.style.display = "none";
+        };
+      } else {
+        detailImg.style.display = "none";
+        detailImg.removeAttribute("src");
+        coverBox.style.display = "none";
+      }
+
+      const prog = getBookProgress(book.id);
+      const continueBtn = document.getElementById("continueDetailBtn");
+      if (prog) {
+        continueBtn.style.display = "inline-flex";
+        continueBtn.textContent = `Kaldığın Yerden Devam Et (Böl. ${prog.chapterIndex + 1} / S.${prog.pageIndex + 1})`;
+        continueBtn.onclick = () => continueBook(book.id);
+      } else {
+        continueBtn.style.display = "none";
+      }
+
+      document.getElementById("detailTitle").textContent = book.baslik;
+      document.getElementById("detailMeta").textContent =
+        `${book.tur} • ${book.durum} • Toplam Bölüm: ${book.bolumler.length} • ${book.program}`;
+      document.getElementById("detailSummary").textContent = book.ozet;
+
+      document.getElementById("startReadingBtn").onclick = () => openChapter(0, 0);
+
+      const list = document.getElementById("chapterList");
+      list.innerHTML = `
+        <div class="chapter-list-header">
+          <strong>Bölüm Listesi</strong>
+          <span class="book-meta">Toplam Bölüm: ${book.bolumler.length}</span>
+        </div>
+      `;
+
+      book.bolumler.forEach((ch, idx) => {
+        const isLastRead = prog && prog.chapterIndex === idx;
+        const item = document.createElement("div");
+        item.className = "chapter-item" + (isLastRead ? " last-read" : "");
+        item.innerHTML = `
+          <div>
+            <strong>${ch.baslik}</strong>
+            <div class="book-meta">${ch.tarih || ""}${isLastRead ? ` • <span class="last-read-tag">Kaldığın bölüm (Sayfa ${prog.pageIndex + 1})</span>` : ""}</div>
+          </div>
+          <span>Oku →</span>
+        `;
+        item.onclick = () => openChapter(idx, isLastRead ? prog.pageIndex : 0);
+        list.appendChild(item);
+      });
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function formatInlineText(rawLine) {
+      let safe = escapeHtml(rawLine);
+      safe = safe.replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/gi, "<u>$1</u>");
+      safe = safe.replace(/\*\*([\s\S]+?)\*\*/g, "<strong>$1</strong>");
+      safe = safe.replace(/\*([^*\n]+?)\*/g, "<em>$1</em>");
+      return safe;
+    }
+
+    function splitIntoPages(paragraphs) {
+      const pages = [[]];
+      paragraphs.forEach((p) => {
+        if (p.trim() === "---SAYFA---") {
+          pages.push([]);
+        } else {
+          pages[pages.length - 1].push(p);
+        }
+      });
+      return pages.filter((pg) => pg.length > 0);
+    }
+
+    function openChapter(index, pageIdx = 0) {
+      const book = KITAPLAR.find((b) => b.id === currentBookId);
+      if (!book || !book.bolumler[index]) return;
+      currentChapterIndex = index;
+
+      const ch = book.bolumler[index];
+      chapterPages = splitIntoPages(ch.metin || []);
+      if (!chapterPages.length) chapterPages = [[""]];
+      currentPageIndex = Math.max(0, Math.min(pageIdx, chapterPages.length - 1));
+
+      saveBookProgress(book.id, currentChapterIndex, currentPageIndex);
+      renderPage();
+    }
+
+    function populateChapterSelect(book) {
+      const selects = [
+        document.getElementById("topChapterSelect"),
+        document.getElementById("chapterSelect")
+      ].filter(Boolean);
+
+      selects.forEach((select) => {
+        select.innerHTML = "";
+        book.bolumler.forEach((ch, idx) => {
+          const opt = document.createElement("option");
+          opt.value = String(idx);
+          opt.textContent = ch.baslik || `Bölüm ${idx + 1}`;
+          if (idx === currentChapterIndex) opt.selected = true;
+          select.appendChild(opt);
+        });
+      });
+    }
+
+    function renderPage() {
+      const book = KITAPLAR.find((b) => b.id === currentBookId);
+      const ch = book.bolumler[currentChapterIndex];
+
+      saveBookProgress(book.id, currentChapterIndex, currentPageIndex);
+
+      document.getElementById("homeView").style.display = "none";
+      document.getElementById("bookDetailView").style.display = "none";
+      document.getElementById("readerView").style.display = "block";
+
+      document.getElementById("readerBookTitle").textContent = book.baslik;
+      document.getElementById("readerChapterTitle").textContent = ch.baslik;
+      populateChapterSelect(book);
+      updateReadProgressPill();
+
+      const topPrevChapterBtn = document.getElementById("topPrevChapterBtn");
+      const topNextChapterBtn = document.getElementById("topNextChapterBtn");
+      if (topPrevChapterBtn) topPrevChapterBtn.disabled = currentChapterIndex === 0;
+      if (topNextChapterBtn) topNextChapterBtn.disabled = currentChapterIndex === book.bolumler.length - 1;
+
+      const indicator = document.getElementById("pageIndicator");
+      if (chapterPages.length > 1) {
+        indicator.style.display = "block";
+        indicator.textContent = `Sayfa ${currentPageIndex + 1} / ${chapterPages.length}`;
+      } else {
+        indicator.style.display = "none";
+      }
+
+      const bodyEl = document.getElementById("readerBody");
+      bodyEl.innerHTML = chapterPages[currentPageIndex]
+        .map((p) => `<p>${formatInlineText(p)}</p>`)
+        .join("");
+
+      document.getElementById("backToBookBtn").onclick = () => openBook(book.id);
+
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+
+      if (currentPageIndex > 0) {
+        prevBtn.disabled = false;
+        prevBtn.textContent = "← Önceki Sayfa";
+        prevBtn.onclick = () => { currentPageIndex--; renderPage(); };
+      } else {
+        prevBtn.disabled = currentChapterIndex === 0;
+        prevBtn.textContent = "← Önceki Bölüm";
+        prevBtn.onclick = () => openChapter(currentChapterIndex - 1);
+      }
+
+      if (currentPageIndex < chapterPages.length - 1) {
+        nextBtn.disabled = false;
+        nextBtn.textContent = "Sonraki Sayfa →";
+        nextBtn.onclick = () => { currentPageIndex++; renderPage(); };
+      } else {
+        nextBtn.disabled = currentChapterIndex === book.bolumler.length - 1;
+        nextBtn.textContent = "Sonraki Bölüm →";
+        nextBtn.onclick = () => openChapter(currentChapterIndex + 1);
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      setTimeout(updateSideRail, 50);
+    }
+
+    init();
+  </script>
+</body>
+</html>
