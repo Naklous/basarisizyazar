@@ -14,7 +14,6 @@ const KITAPLAR = [
     "durum": "Tamamlandı",
     "kapakRenk": "#2c3545",
     "ozet": "Uzaya yayılan şirketler, bir noktada ülkelerden daha güçlü hâle geldi ve ülkelerin çağı\nsessizce kapandı. Ancak bu devler, uzayda buldukları hiçbir şeyi kimseyle\npaylaşmadı. Şeffaflık, onların sözlüğünde yoktu.\nSonra galaksinin başına bir musibet çöktü: Uyumsuzlar. İnsan idrakinin çok üzerinde\nolan bu uzaylı ırkı, çıplak gözle bakan herkesin aklıyla oynuyordu. Koloni koloni\ndolaşıp bütün kaynakları tüketen Uyumsuzlar, insanlığı tarihin en büyük kıtlığına\nsürükledi. Bu felaket, Evoke Systems’in de kurucusu olan Yüce Dünya Cumhuriyeti\n(YDC) Başkanı Tiberon Solegard’ın eline eşsiz bir fırsat verdi: otoriter bir güç kurmak.\nUyumsuzlar çekilip gittiğinde YDC, galaksinin tek kontrol gücü olarak ayakta kalmıştı.\nİsyancı koloniler birer birer susturuldu. Galaksi artık ölü bir galaksiydi.\nHikâyemizin kahramanı, YDC’nin 12 kurumundan biri olan Biyoetik Denetleme\nKurumu’nun (BEDK) müfettişidir. Bilmediği bir sebepten dolayı 400 yıldır bir fanusun\niçinde uyumaktadır. Bir elektrik kesintisiyle uyandığında, yolsuzlukla yoğrulmuş\nkurumun kendisine hâlâ maaş yatırdığını öğrenir: 400 yıldır uyuyor ama maaşı\ndüzenli yatıyordur. Tek isteği, bu birikmiş serveti alıp inzivaya çekilmektir. Ama\nemekliliğinden önce son üç görevini tamamlaması gerekmektedir.\nBu görevlerde ona, insan olmaya çalışan robot asistanı eşlik eder. Amaçları, üç\nbüyük biyolojik deneyin etik olup olmadığına karar vermektir. Ama karar vermek\ngöründüğü kadar kolay değildir. Gelecekte etik nasıl şekillenmiştir? Robotlaşan bir\ndünyada insanlık ne hâle gelmiştir? Ve en önemlisi: bu galaksi neden gerçekten\nölüdür?\nBütün bu sırlar açığa çıktığında, galaksiyi çok daha büyük bir felaket beklemektedir.",
-    "program": "Tamamlandı",
     "bolumler": [
       {
         "no": 1,
@@ -3431,7 +3430,8 @@ const KITAPLAR = [
       }
     ],
     "kapakGorsel": "kapak1.png",
-    "seri": "Ölü Galaksi Destanı"
+    "seri": "Ölü Galaksi Destanı",
+    "kitapNo": 1
   },
   {
     "id": "kitap-1797102330053",
@@ -3441,7 +3441,6 @@ const KITAPLAR = [
     "kapakRenk": "#2c3545",
     "kapakGorsel": "kapak2.png",
     "ozet": "Bir arkadaşının kendini feda etmesi sayesinde ölümden dönen Mehmet’in önünde artık tek bir seçenek vardır: John Crowrift’ten ve Yüce Dünya Cumhuriyeti’nden kaçmak. Sığınabileceği tek yer ise insanlığın çoktan terk ettiği, mutantların çiftliklerde üretilerek beden parçalarının ticaretine konu edildiği, kanunsuz ve acımasız bir ötegezegendir.\n\nİnsanlığın ayak basmadığı, kaosun hüküm sürdüğü bu uzay vahşibatısında Mehmet, gezegenin tek insanı olarak hayatta kalmak zorundadır. Bir yandan peşindeki avcılardan kurtulmaya, diğer yandan kendisini av olarak görebilecek yerel halktan saklanmaya çalışacaktır.\n\nNe var ki Mehmet’in henüz bilmediği bir şey vardır…\n\n**Yağmurdan kaçarken doluya tutulmuştur.**",
-    "program": "Tamamlandı",
     "bolumler": [
       {
         "no": 1,
@@ -6961,7 +6960,8 @@ const KITAPLAR = [
         ]
       }
     ],
-    "seri": "Ölü Galaksi Destanı"
+    "seri": "Ölü Galaksi Destanı",
+    "kitapNo": 2
   },
   {
     "id": "kitap-1797104530809",
@@ -6972,7 +6972,6 @@ const KITAPLAR = [
     "kapakRenk": "#2c3545",
     "kapakGorsel": "kapak3.png",
     "ozet": "Galaksinin unutulmuş bir köşesindeki ücra bir kaynak üssünde, neredeyse bir asırdır sürgün hayatı yaşayan Aldoux Weisshafen için hayatın pek de karmaşık bir anlamı yoktur: aylaklık, sefahat ve kendisi için özel olarak tasarlanmış melez sevgililerle geçirilen uzun yıllar... Soylu Weisshafen hanedanının bu başına buyruk varisi, sorumluluklardan uzak, kendi küçük dünyasında yaşamaktan fazlasını istemez. Ta ki kendisini küçümseyen ve aynı zamanda amiri olan ağabeyi Lucius Varden, etik dışı yöntemlerle yaratılmış uzaylı sevgililerinin varlığından haberdar olana kadar.\nBir anda bütün dünyası tehlikeye girer. Aldoux için artık kaybedeceği şey yalnızca özgürlüğü ya da konforlu hayatı değildir; değer verdiği, kendine ait bir dünya kurduğu bu eşsiz mutantların da elinden alınması söz konusudur. Onları korumak ve nefret ettiği eski hayatına dönmemek için bugüne dek özenle kaçtığı sorumlulukları üstlenmekten başka çaresi kalmaz. Üssün kontrolünü ele geçirmek, başına buyruk robot ordusunu kendi etrafında toplamak ve birbirinden farklı sakinlerini ortak bir amaç uğruna birleştirmek zorundadır. Ancak bu kez vereceği mücadele, yalnızca hayatta kalmakla ilgili değildir. Aldoux, belki de ilk defa kim olduğunu ve ne olmak istediğini kanıtlamak zorundadır.\nPeki, ömrünü ayrıcalıkların gölgesinde tüketen bu aylak varis, sevdiklerini korumak uğruna galaksinin kaderini değiştirebilecek birine dönüşebilir mi?\n\nBazen bir galaksiyi değiştirmek için önce kendini değiştirmek gerekir.",
-    "program": "Tamamlandı",
     "bolumler": [
       {
         "no": 1,
@@ -10228,7 +10227,8 @@ const KITAPLAR = [
           "Büyük bir beyazlık… Uzay gemisinin bütün bir gövdesi beyazlık ile havaya uçarken diğer uzay gemileri çoktan havaya uçmuşlardı. J4-U’lar manevralar ile devasa lazer ışınlarından kaçarken, bizim uzay gemimiz gövdeden ikiye bölünmüştü. Bütün herkesin ciğerleri uzay boşluğunun havasıyla daha dolmaya başlamadan bir patlama daha… Bir patlama daha… Çığlıklar ve daha nice şey uzay boşluğunda yayılmıyordu. Yayılsaydı mahşerin ayak seslerini orada duyabiliyor olurduk. Uzay boşluğuna doğru savruluyordum. Etrafımız sadece metal hurdalar ve insan cesetleriyle kaplıydı. Patlamalardan biri daha çok yakınımda oldu ve bütün her şey bir anda karardı. Artık bir varissem bile ölü galaksinin varisiydim."
         ]
       }
-    ]
+    ],
+    "kitapNo": 3
   },
   {
     "id": "kitap-1797105159559",
@@ -10239,7 +10239,6 @@ const KITAPLAR = [
     "kapakRenk": "#2c3545",
     "kapakGorsel": "kapak4.png",
     "ozet": "Galakside sayısız sömürge kolonisi vardır ancak bütün bu koloniler arasında, TESO şirketinin demir yumruğuyla yönettiği ve hilkat garibesi Labiba’nın hüküm sürdüğü Uruzen Şehri, kendine has karanlık şöhretiyle ayrı bir yerde durur. Sayısız insanın sömürülmesi ve istismar edilmesi pahasına ele geçirilen bu gezegende, Doktor Sevda hâlâ içindeki insanlığı susturamamış, vicdanını bütün baskılara rağmen korumaya çalışan bir doktordur.\nNe var ki Sevda’nın bilmediği bir şey vardır: YDC’nin gözünden uzak bu lanetli gezegende, galaksinin kudret sahipleri çoktan kendi oyunlarını kurmuşlardır. Savaşların fitili ateşlenmiş, kimin yaşayacağına ve kimin öleceğine karar verilmiştir. Gezegenin, hatta belki de bütün galaksinin kaderi, birkaç satranç taşının yerinden oynatılmasına bakmaktadır. Ta ki Doktor Sevda, çoktan ölü kalması gereken birini uyandırana kadar...\nGalaksinin uçsuz bucaksız ve acımasız karanlığında, kurtarılmaması gereken bu adam, Uruzen’i bekleyen felaketi değiştirebilir mi? Yoksa geçmişinin gölgesinden kurtulmayı başaramayıp yaklaşan yıkımın bir parçası mı olur? Bir zamanlar olduğu kişiyi geride bırakıp yüce bir kahramana dönüşmesi mümkün müdür?\n\nBazen bir galaksinin kaderini değiştirmek için gereken tek şey, yanlış kişinin yeniden hayata dönmesidir.",
-    "program": "Tamamlandı",
     "bolumler": [
       {
         "no": 1,
@@ -14988,7 +14987,8 @@ const KITAPLAR = [
           "“Çok güzel… Marcin Grom bana bir sır verdi; o sırrın ise Weisshafen ailesine karşı bir silah olabileceğine güveniyorum.”"
         ]
       }
-    ]
+    ],
+    "kitapNo": 4
   },
   {
     "id": "kitap-1797149565506",
@@ -14999,7 +14999,6 @@ const KITAPLAR = [
     "kapakRenk": "#2c3545",
     "kapakGorsel": "kapak5.png",
     "ozet": "Hyperion gemisinin kaybı ve hanedan reisinin ölümüyle Weisshafen ailesi, tarihinin en büyük siyasi krizlerinden biriyle karşı karşıya kalır. Jolkien gezegeninin nüfuzu altında ezilmek istemeyen hanedan, taht oyunlarının ve güç mücadelelerinin ortasında yeni bir reis seçmek zorundadır. Ancak bu seçim, yalnızca ailenin geleceğini değil, bu ölü galaksinin kaderini de belirleyecektir.\nHanedan reisliğinin gücünü başkalarının ellerine bırakmaya niyetli olmayan Weisshafenlar da vardır. Bunlardan biri, ailenin katı geleneklerini çiğneyerek doğal yollarla dünyaya gelen bir çocuğa sahip olan Hector Weisshafen’dır. Hector için bu seçim, sıradan bir iktidar mücadelesinden çok daha fazlasıdır. Hanedanın başına geçemediği takdirde eşini ve çocuğunu kaybedebileceğine inanan Hector, ailesini koruyabilmek için reislik makamını ele geçirmek zorundadır.\nBaron Weisshafen, Matthias Weisshafen ve Gorgon Weisshafen gibi güçlü adayların bulunduğu bu mücadelede avantaj elde etmek isteyen Hector’un önünde tek bir yol vardır: Bir Hyperion gemisine sahip olmak. Fakat böylesine değerli bir güce ulaşabilmesi için Claudis gezegeninden gelen gizemli bir yatırımcıyla anlaşma yapması gerekmektedir. Bu yatırımcının adı Edmond Kingsley von Claudis’tir.\nNe var ki Weisshafen ailesinin henüz bilmediği bir gerçek vardır: Edmond Kingsley von Claudis, yalnızca bir yatırımcı değildir. Kirli geçmişinin gölgesinde sakladığı hesapları ve hanedan üzerindeki gizli planlarıyla, Weisshafenların iktidar mücadelesine çoktan kendi oyununu dahil etmiştir. Ve belki de bu oyunda asıl kimin tahta oturacağına karar verecek kişi, hanedanın hiçbir üyesi değildir.\nNe var ki şeytanla masaya oturanlar, anlaşmanın bedelini ancak ruhlarını kaybettiklerinde anlarlar.\n",
-    "program": "Tamamlandı",
     "bolumler": [
       {
         "no": 1,
@@ -18920,6 +18919,245 @@ const KITAPLAR = [
           "“Aslında bakarsan…”  Lara sinirlenir gibi oldu fakat sarılmaya devam etti. O sırada Jose, ayağının ucundaki kaset çalara dokundu. Blues rock müziği çalmaya başladığında, Ogvetna ve diğer Dermovoxlar da oraya doğru gelmişlerdi.",
           "“Bir savaşın geldiğini biliyoruz ve hazırlanıyoruz.” Diyordu Mehmet ki, Lara parmağını Mehmet’in dudağına koyup onu susturdu. Müziğin ritmiyle sallanmaya başladıklarında:",
           "“Lütfen bu anı konuşup mahvetme demişti.” Lara Sharon. “Bırak da müzik konuşsun.”"
+        ]
+      }
+    ],
+    "kitapNo": 5
+  },
+  {
+    "id": "kitap-1797157215130",
+    "baslik": "Ay Işığının Altında",
+    "tur": "Karanlık Fantastik",
+    "seri": "Uğursuz Kısa Hikayeler",
+    "durum": "Tamamlandı",
+    "kapakRenk": "#2c3545",
+    "kapakGorsel": "kapak6.png",
+    "ozet": "İnancının gölgesinde yıllarca savaşan bir şövalye, eve dönüş yolunda karşılaştığı gizemli bir kadın ve yeşil gözlü bir ihtiyarın ardından kendi günahlarıyla yüzleşmek zorunda kalır. Ancak bazen Tanrı'nın adaletiyle şeytanın oyunu arasındaki çizgi o kadar incedir ki insan, işlediği günahın cezasını masum birinin alevlerinde görür.",
+    "bolumler": [
+      {
+        "no": 1,
+        "baslik": "Bölüm 1 — İnancın Son Nöbeti",
+        "tarih": "2026-12-13",
+        "metin": [
+          "Çok uzun zamandır bu sesleri duyuyorum. Kulağıma değmeden zihnimin içine giriyorlar, bana daha önce haberimin bile olmadığı şeyler fısıldıyorlar. Aynı denizcileri kayalara çeken sirenler gibi beni içlerine çekmeye çalışıyorlar fakat… Fakat ben böyle şeyler için fazlasıyla inançlı bir adamım. İnançlı olmasam çıktığım bu yolculuktan dönemez, savaş alanındaki diğer inançsız cesetlerin arasına katılmış olurdum.",
+          "Ben… Ben, yüce Tanrı'nın kudretli korumasını kan gölüne dönmüş savaş alanında sırtında taşıyanlardandım. Dostlarının bedenleri parçalanırken gözlerini bile kısmayacak kadar korkusuz olanlardan… Kâfirlerin göğüslerini deşerken, uzuvlarını koparırken gözlerini yummayacak kadar gaddar olanlardan… Kana bulanmış vücudumla yorgunluktan tir tir titrerken pes etmeyecek kadar da azimliydim. Ben o savaş alanında inancımı kanıtlamıştım! Kanıtlanmış bir inancın sahibinin zihnine girmek isteyen bu seslere tabii ki de karşı koyacaktım!",
+          "*“Demek oluyor ki bu sesler beni inancımdan koparmak istiyorlar…”* diye düşünüyorum.",
+          "Yaprakların soğuk rüzgârlar eşliğindeki hafif hışırtıları, kulağıma bir ninni gibi çarpıyor. Zemin, kış uykusuna yatmış bir ayıyı bile uyandırabilecek kadar soğuk. Üzerinde yattığım topraktaki çakıl taşlarının yüzümü deşmeye çalıştıklarını hissedebiliyorum. Umursamıyorum… Altıma sereceğim herhangi bir şeyi ezip toprağa ulaşabilecek kadar iri bir adam olduğumu biliyorum. Kalın kafalı olduğumu da… Ondan umursamıyorum. Bu kalın kafaya inen onca darbeden sonra bu çakıllar acıtmıyorlar bile…",
+          "Yanan odunun çıtırtıları bana güven veriyor. Aynı göğsümdeki o inanç parçası gibi bir türlü sönmek bilmeyen ateş, başucumda yanmaya devam ederken gözlerimi açmaya bile gerek duymuyorum. Sırtım burkulmuş, ellerim ise kucağıma aldığım kılıcımda. Bacağıma, ne olur ne olmaz diye bağladığım çuvalım rüzgârda hafifçe sallanıyor. İçinde erzaklarım, eşyalarım var…",
+          "“İnancımı almak istiyorlar ha?” diye içimden geçirip gülüyorum. “İnancım için mükâfatlandırılacağımı biliyorum… Neden onu bir fısıltının kucağına bırakıp bütün emeklerimi mahvedeyim ki? Biliyorum… Kesinlikle biliyorum…”",
+          "Omzumda küçük bir kesik var. Surlara merdivenlerle tırmanırken yediğim bir oktan… Güneşin ışığı gözümü kamaştırırken ve kaskıma yediğim balyoz darbesiyle sarsılırken omzumu açık bırakmam işten bile değildi. Aşağı düşmemek için merdivenlere sıkıca sarılırken bütün bir dünyam etrafımda dönmüştü. Şanslıydım ki boka batırılmamış bir oktu; zehirli değildi, paslı değildi. Bütün bir kuşatmayı omzumdaki o okla geçirmiş, yarayı büyüttükçe büyütmüştüm.",
+          "O zamanlar öleceğime inanıyordum. Ondan çekinmeden savaşabiliyordum. Bir savaşçının umursamazlığı vardı üzerimde… Ölümle burun burunayken ondan kaçmaya çalışmak pek tutunulabilir bir his değildi. Onu kucaklamak her zaman en iyisiydi.",
+          "Şimdi o yara bir kez daha sızlamaya başladı. Saçmalığa bak! Şimdi, uyumadan önce! Son rahatsız gecemden hemen önce… Eve varmadan önceki o uğursuz gecede…",
+          "Omzumdaki damardan etrafa yayılan ağrının başımdaki damarları doldurduğunu, onları davul gibi şişirdiğini hissedebiliyorum. Kalbim her attığında kafama pompalanan kanın, başımdaki o davula bir tokmakla vurduğunu ve kafamı sıkıştırdıkça sıkıştırdığını hissedebiliyorum.",
+          "Hiç zamanı değildi. Uyuyacak kıvama gelmiştim. Göz kapaklarım yanıyor, vücudum uyumak için yalvarıyor ama uyuyamıyordum. Öfkeleniyorum… Göz kapaklarımın altında acıyla yanan gözlerimi hissettikçe öfkeleniyorum. Yanan gözlerime, uyuyamayan kafama, omzumdaki yaraya… Her şeye öfkeleniyorum! Gerekirse gözlerimi çıkartıp acısından öyle kurtulmalıyım! Savaş alanında taşımayı bırakmadığım hayatta kalma arzum, şu anki uyuma arzumun yanında hiçbir şey kalıyor! İki gündür adam akıllı uyuyamayınca geriye hiçbir şeyin önemi kalmıyor!",
+          "Savaş sonrası alacağım ödülün bir parçası şu an yaşayacağım küçük çaplı huzuru da içermiyorsa… İçermiyorsa bile önemli değil… Ödülüm gelene kadar bekleyeceğim…",
+          "Ama dayanamıyorum. Gözlerimi açıyorum ve ateşe doğru bakıyorum. Ateş, odunları hiçbir şeyi umursamadan yakmaya devam ediyor. *“Ateşi kıskanıyorum!”* Odun attıkça harlanıyor, büyüyor, genişliyor, yayılıyor, güçleniyor… Beslendikçe… Eğer ellenmezse de yavaş yavaş sönüyor, hiçbir şeyi umursamadan. Hiçbir acı çekmeden, hiçbir karşılık vermeden, çabalamadan. Hiç yolunu kaybetmeden… Ya da zorla söndürülüyor, bir anda… Asla çabalamıyor… Kabulleniyor… Yanmak için gösterdiği çaba asla bir mücadele değil… Yayılıyor, ilerliyor… Önü kesilene kadar gidebileceği yere gidiyor, gidemediği yerde sönüyor. Biz insanlar öyle değiliz! Sönmeden önce bile hâlâ olabildiğince parlak bir şekilde yanmaya çalışıyoruz. Yakamayacağımızı bildiğimiz odunları yakmaya çalışıyor, güçsüz alevlerimizle kendimize yol çizebileceğimize inanıyoruz. *“Kahretsin! Omzum gerçekten ağrıyor!”*",
+          "Dişlerimi büyük bir acıyla sıkıyorum. Ağzımda kalan son dişlerimin de parçalandığını hissedebiliyorum. Dizginlenemez bir soğuk sarıyor bedenimi… Terlemeye başlıyorum. Öyle terliyorum ki terimin altında boğulacak gibi hissediyorum. Terin beni boğmaya başladığını fark edince yattığım yerden bir anda doğruluyorum. Uykusuzluk! Gitmiyor! Bitmiyor! Bayılmak istiyorum ama bayılamayacak kadar kudretli olduğumu biliyorum! Zihnim acıya alıştı artık! Vücudum ise acının müptelası olacak neredeyse! Kahretsin! Ah! Kahretsin…",
+          "Kendimi yumrukluyorum. Önce şakağıma, ardından karnıma, olanca gücümle yumruk atıyorum. Bunlar hayıflanmak için yapılan darbeler değil; bunlar belki de kendimi bayıltma çabam. Öfkeyle dişlerimi sıkarken kendime vurduğum her bir darbe iz bırakabilecek kadar güçlü ve ardı ardına geliyor. Ateşin yanında uzanırken kendini yumruklayan bir adamım artık… “Hadisene be!” diye bağırıyorum. Öfkemi dışarı vurursam rahatlayacağımı düşünüyorum. Ormanın içinde öfkeyle bağıran, kendini yumruklayan bir adamım artık.",
+          "Zırh parçalarımın ayağıma bağlı olan çuvalımda olduğunu biliyorum. *“Belki de eldivenlerimi elime takarsam daha etkili olabilirim.”* diye düşünüyorum. Belki de o zaman kendimi bayıltabilirim. Çünkü artık bedenim dayanamıyor… Uykusuzluk değil beni delirten, hayır! Huzura erememek, sessizliğe erememek, dinlenememek! Sönememek! Diğer tarafta zaten uyuyamayacağım! O zaman bırak da bu tarafta uyuyayım!",
+          "Hafif bir esinti esti fakat soğuk değildi. Soğuk değildi fakat serinletiyordu. Serinletiyordu fakat bana değdiğini hissedemiyordum. Bu serinlik, hafif bir tını da getirmişti beraberinde…",
+          "“Bu tarafı mı istiyorsun? Bırak, bu tarafta öldüreyim. Bırak, bu tarafta kadınları kölem yapıp onları becerebileyim. Bırak, çalıp çırpıp daha sonra çaldıklarımı insanların gözlerine sokabileyim mi demek istiyorsun?” Çok sakin bir tondu bu. Emin, şefkatli… Garip bir yerden gelen, bir anda söylenen sözcükler.",
+          "Bu sesi… Bu sesi biliyorum. Kafamın içindeki düşünceleri duyuyor ve onlardan feyz alarak cevap veriyor, doğru… Ama bunlar kesinlikle benim düşüncelerim değiller. Hayır, ben asla böyle bir şey söylemem. Bunlar başka birinin sözleri. Bu ses başka birinin sesi…",
+          "Bu ses, o fısıltıların sesi mi yoksa? Daha önce duyup durduğum… Ama hiçbir zaman bu kadar net değildi. Evet… Gene o sesi duydum işte! Kafamın içinde, kulağımın dibinde! Şimdi belki de siz de duydunuz! O *rospu evladını* bulduğum yerde geberteceğim!",
+          "Ayağa kalkıyorum. Ayağıma bağlı çuvalımın içine elimi atıp kurcalamaya başlıyorum. Omzumdaki ağrı kafama vuruyor, gözlerimi kapatıyorum. Kendime vurduğum darbelerden dolayı bayılacak gibiyim ve bir yandan da uykusuzluk gözlerimi parçalıyor. Yüzümü yumruklamaktan kanamaya başlayan güçsüz ellerimle, kapalı gözlerimle ve baygın bedenimle sadece bomboş çuvalın içinde elimi gezdiriyorum. Bir şey arıyorum… Erzaklardan bir parça, biraz su… Hiçbir şey bulmayı beceremiyorum! O kadar kötü bir durumdayım ki…",
+          "“Ne denli acı çektiğinin farkında değil misin?” diyor bir ses. Fakat bu seferki ses zihnimin içine işlenmiyor. Küçük bir esinti gibi kulağımın içine giriyor, zihnimi yumuşatıyor. Bu ses, kalın ve kıvrımlı bir dudağın ıslaklığıyla birlikte geliyor… Bembeyaz tenli küçük bir burnun nefesini taşıyor içinde… Sesteki huzur, alımlı bir vücuttan çıkıyor; genç bir kadının sahip olabileceği en güzel vücuttan…",
+          "Gözlerimi yavaşça açıyorum fakat uykusuzluktan yanan gözlerim fazla dayanamadan kapanıyor. Ama o gözlerimin açık olduğu kısa zamanda fark edebildiğim tek şey mavilik oluyor. Parıldayan, cennetten gelen bir mavilik.",
+          "“Yeterince acı çekmedin mi artık?”",
+          "“Evet…” diyorum. Ne diyeceğim ki başka? Beni anlayan birinin sonunda çıktığını düşünürken dolan gözlerimle birlikte hayır diyebileceğimi düşünmüyorum.",
+          "Omzumda bir el hissediyorum. Tam yaramın olduğu yerde. O kadar narin bir el ki hiçbir şeyi kıramayacağı besbelli. Kalbimi söküp çıkarsa o el, yıllarca saklayabilir avucunun içinde. Bunu biliyorum. El omzumu yavaşça okşarken omzumdaki yaranın yavaşça silindiğini hissediyorum. Aynı yavaşça sönen bir alev gibi sönüyor acı, her zaman imrendiğim o alevler gibi. Omzum, soğuk bir pınara bırakılmış elmalar gibi yavaşça soğuyor.",
+          "“Yoruldun, değil mi? Dinlenemedin…”",
+          "Susuyorum… O dudakların sözcüklerinden sonra söylenebilecek bir söz bulamıyorum. O dudakları görmek için can atıyorum. Gözlerimi açmak için zorlarken başka bir narin el, göz bebeklerimin önüne perde gibi iniyor. Bir anda bütün yorgunluğumun ayak parmak uçlarımdan akıp gittiğini hissediyorum. Sanki bedenimde ruha dair bile hiçbir şey kalmamış gibi hafiflediğimi hissediyorum.",
+          "“Seni anlıyorum… Diğer herkesi anladığım gibi… Ah… Ah…” Her ah çekişinde göğüsleri kalkıp iniyor, ağzından çıkan sıcak havaları omzumda hissediyordum. Ses kulaklarıma yaklaştıkça nefesi daha da sıcaklaşıyordu. “Sizler yok musunuz? Kendinizi fazla hırpalıyorsunuz… Oysa sadece durmayı öğrenseniz.”",
+          "“Özür dilerim…” demiştim bir kez daha gözlerim dolarken. “Özür dilerim…” Neden dilediğimi bile bilmiyordum. Göğsümün çok uzun zamandır saklı olan yerinden çıkan bu sözler gözyaşlarımı akıtıyordu. Özür dilenecek bir şeyin olduğunu hep bilen ruhumdan geliyordu bu özür ama ben ruhumu bile anlayamıyordum.",
+          "“Özrün kabul edilmiştir, yaralı şövalye…” diyor kadın ve kafamı yavaşça geriye doğru itmeye başlıyor. Arkamda ateş olması gerekirken kendimi zemine bıraktığım yer ıslak bir zemin. Ayaklarım ne ara yürümüş, bedenim ne zaman yer değiştirmiş, hiçbir fikrim yok. Islak zeminde yatarken bütün vücudumun yavaşça soğuduğunu hissediyorum.",
+          "Kadının bütün ağırlığı üstümde belirirken gözlerimin yavaşça açıldığını hissediyorum. Uyuyabilecek kıvamdaydım… Sadece gözlerimi kapamam ve uyumak istemem yeterliydi fakat o kadını görmek istiyorum. Kucağıma oturarak üzerime verdiği bütün ağırlığıyla beni ıslaklığa gömen o kadını… O paha biçilemez olanı… O, hayatımı kurtaran kadını! Belki de ona hayatımı borç olarak vermeli, onun köpeği gibi etrafında gezmeliyim. Ne kaybedebilirim ki? Bunca zamandır her şeyimi başkalarının amacı uğruna zaten feda etmedim mi? Neden bu sefer beni mahvedecek olanı kendi ellerimle seçmeyeyim?",
+          "Gözlerim yavaşça açılırken o narin eller, sanki yavru bir kuşu tutan o narin eller, gözlerimin önünden çekilmeye başlıyorlar. Gözlerim açılınca yüzümün tam üstünde bir yüz görüyorum. Ateşin ışığı yüzüne vururken parıldayan küçük bir yüz. Mavi gözlü, sarı saçlı bir yüz bu. Hafif çekik gözlerinden şehvet ve şefkat akıyor. Yüz hatları bir roman gibi; her bir detayı insanı daha da heyecanlandırıyor. Dudakları ise… Dudaklarının içi ıslak fakat üstleri epey kuru. Kadın demek ki dudaklarını hiç yalamamış, kuruluğu gidermeye çalışmamış. Belki de bir şeyi bekliyor. Zaten halsizliğinden susuz kaldığı pekâlâ okunabiliyor.",
+          "Dudaklar bana yaklaştıkça içimin huzura ermeye başladığını fark ediyorum. “Aynı güzeller güzelime benziyorsun…” diyorum.",
+          "Bir anda öfkeden başım dönüyor. O an… O an her şeyi hatırlamaya başlıyorum. Dönmem gereken yeri, hayatımı paylaştığım kadını… Ödülü… Tanrı'nın bana vereceği o yegâne ödülü. Dinmek bilmeyen ıstırapların sonunda alacağım biricik ödül…",
+          "Yavaşça kadının vücuduna doğru bakıyorum. Alımlı kadının vücudu çırılçıplak ve üstüme kurulmuş. Kadını üstümden atmak için çabaladığımda hiçbir şey olmuyor. Kadın hafif gözükmesine karşın epey ağır. Üzerimizdeki ay ışığı kadının paha biçilemez vücudunu aydınlatırken ve yüzü yavaşça yüzüme doğru yaklaşırken…",
+          "“Karşı mı koyuyorsun?” diyor hafif hüzünlü bir ses tonuyla. “Beni ret mi ediyorsun? Sana… Sana onca yaptığım şeyden sonra.”",
+          "“Olmaz… Bunu yapamam…” diyorum fakat sesimi ağzımdan çıkaramıyorum. Ağzım sanki dikilmiş gibi kaskatı kesilmiş; ses ağzımın içinde yankılandıktan sonra zihnime geri düşmüş, bu sefer zihnimin içinde yankılanmaya başlamıştı. Yapamam demek istiyorum fakat bedenim durumu kabullenmiş gibi.",
+          "“Karşı koymak istemediğini biliyorum… Ah… Seni aptal çocuk… Artık kabullen ve bitir şu işi… İzin ver de sana göstereyim…”",
+          "Kadının dudakları benim dudaklarımla buluşurken bütün vücudumun kaskatı kesildiğini hissedebiliyorum. Kadın vücudumun en narin yerlerini okşarken hararetli bir şekilde sevişmeye başlıyoruz. Ay ışığının altındaki o hazineden bir parça alırken kendimden geçiyorum. Bu, beni öldürebilecek kadar büyük bir hazken… Belki de mutlulukken…"
+        ]
+      },
+      {
+        "no": 2,
+        "baslik": "Bölüm 2 — Nehrin Tutsağı",
+        "tarih": "2026-12-13",
+        "metin": [
+          "“Kahretsin!” diye bağırarak terler içinde uyandım. Uyumak için uzandığım ateşin yanındaydım gene fakat ateş sönmüştü. Dudağımda orada olmaması gereken bir uyuşukluk hissediyordum. Elimi dudağıma atıp dudağımı ovuştururken dün gece olan şeyleri düşünüyordum. Dudağım bu denli susuzluğa rağmen ıslaktı. Dudağım, çok uzun zamandır yük olarak taşıdığı o çatlaklardan kurtulmuş, renk kazanmış gibiydi… Dudaklarımın neden bu denli canlı olduğunu anlayamıyordum. Bir şey… Dünkü o kadın mı? Bir şeyler, yıllardır çürük meyve, bayat ekmek ve pis su dışında bir şey görmeyen bu dudaklarımı bir kez daha diriltmişti.",
+          "Dudağımın hiç olmadığı kadar diri olduğunu fark edince bunun bir lanet olabileceğini bile düşünmüştüm. Şaşkınlığım korkuya dönüşürken bir anda kendimi uzandığım yerden fırlattım. Çok da uzak olmayan bir mesafede küçük bir nehir olduğunu hatırlıyordum. Ağaçların arasındaki küçük nehre kadar koşmaya çalıştım. Önce ayağıma bağlı olan çuvalım bir taşa takıldı, dizlerimin üzerine sertçe düştüm; hafifçe yuvarlandım. Ayağımdan çözdüğüm çuvalı kenara fırlatıp nehre koşmaya devam ettim. Dudağıma her ne olduysa bunu yapan şeyi dudağımdan kazıyıp çıkarmak, ağzımı iyice temizlemek istiyordum. Eğer… Eğer dün gece yaşananlar bir rüya değildiyse o zaman dudaklarım günahkâr bir edayla lanetlenmiş olmalıydılar. Nehre varınca kendimi dizlerimin üzerine attım. Elimle doldurduğum, içinde tahta parçaları ve toz bulunan suyla ağzımı birkaç kez çalkaladım, dudaklarımı parmaklarımla kazımaya çalıştım.",
+          "“Hayır! Hayır! Bunu yapamam! O bir cadıydı! Kesinlikle bir cadıydı! Lanetlenmiş olmalıyım! Dün geceki o kadın! Beni günahların olduğu yere çekmiş ve beni kirletmiş olmalı. Kahretsin! Aziz bir şövalye olduğumdan ödül alacağım günden bir gün önce mi? Tertemiz geçirdiğim o süre zarfını bir çırpıda köşeye atan fahişe cadı!”",
+          "Yüzüme su vurdum, elimle kıyafetlerimin içine su atıp vücudumu serinlettim. Birkaç kez daha ağzımı çalkaladım. Yorulana kadar da durmadım. Yorgunluktan nefes nefese kalmışken, dizlerim nehrin içindeyken uzaklara bakıp soluklanmaya çalışıyordum. “Ya da hepsi bir rüyaydı… Tanrım'ın bana oynadığı bir akıl oyunu? Belki de bir sınavdı… Tanrım'ın bir sınavı ve ben de bu sınavı geçememiştim. Hayır… Hiçbiri değildi. Sadece bir akıl oyunuydu… Öyle olmalıydı…”",
+          "Daha fazla zaman kaybetmek istemedim. Ayağa kalktım, ateşin yanındaki yattığım yeri toparladım. Eşyalarımı çuvalın içine doldurduktan sonra çuvalın ağzını iyice sıktım. Çuvalın içindeki zırh parçalarını çıkardım ve battaniye için yer açtım. Onları tabii ki de giymeyecektim… Savaş alanı dışında o zırhlarla bu sıcaklıkta gezmek ölüm olurdu. Onları iple birbirine bağlayıp daha sonra çuvalı omzuma bağladığım gibi diğer omzuma da zırh parçalarını bağladım. Kılıcımı kınıyla birlikte belime taktım. Yolculuğa hazırdım.",
+          "Artık bu yolculuğu bitirmenin vakti gelmişti. Vücudum dayanmıyordu, zihnim ise hiç… Karıma, evime ve biricik can dostuma dönmezsem bu yolculuğun sonu olmayacağını hissetmeye başlıyordum.",
+          "Ormanın içindeki yoluma devam etmeye çalışırken bir ses duydum. Bu ses, dün geceki o garip seslerden bir başkası değildi. Hayır… Bu ses anlaşılabilir, tahmin edilebilir bir sesti. Sesi takip ettim. Kılıcı olan, inançlı, güçlü bir adamdım. Dün gece yaşadıklarımın öfkesinden dolayı şu an sinir küpü gibiydim. Vücudumun demir kadar sertleşmiş olduğunu hissedebiliyordum. O an başıma bir şey gelse bile üstesinden gelebileceğimden emindim.",
+          "Ormanın yeşilliği ne zaman görsem gözlerimi yaşartıyordu. Çölde işkence gibi geçen üç aydan sonra bütün bu kokuşmuş orman, cennetten bir parça gibi gözüküyordu. Çürümeye başlamış dalları, dimdik duran ve daha önce üzerine basılmamış otları ayaklarımla eze eze ormanın kenarındaki nehrin başka bir ucuna kadar duyduğum o garip sesi takip etmiştim.",
+          "Harıl harıl akan yeşil nehrin kenarında bir adam uzanıyordu. Sırtüstü düştüğü nehirde sürüklenmemek için devrilmiş bir ağacın dallarına tutunuyordu. Nehir suyu o kadar sığdı ki sırtüstü uzanan adamın kalın boynunu ancak geçiyordu. Adamın yaşlılıktan ağarmış beyaz saçları, bir rahibinkine benzer bir cübbesi vardı. Ne kadar yaşlı olduğunu bilsem de adamın dinç gözüktüğünü inkâr edemezdim. Bir eliyle devrilmiş ağaca tutunmuş, kendini yukarı çekmeye çalışırken bir yandan da elindeki şarap şişesini yudumluyordu. Şarap şişesinin içinde şaraba dair bir şey kalmamıştı artık. Adam yarı baygın bir şekilde şişeyi ne kadar uzun süredir yudumluyorsa içindeki şarap bitmiş, şarabın yerini nehrin pis suları çoktan almıştı. Adam ne zaman şarabından içse nehrin çamurlu suları bir kez daha şişeyi dolduruyorlardı.",
+          "Nehrin kenarına kadar gelip çömeldim, adamı izlemeye koyuldum. Homurdanıyor, bir şeyler mırıldanıyordu. Sanki bir kâbus görüyormuş gibi yarı kapalı gözleriyle suyun içinde hafifçe debeleniyordu. Çok da derin olmayan bu nehirde nasıl ayağa kalkamayıp sürüklendiğini düşünüyordum. Kılıcımı kınından çekip adama yaklaşmayı düşünüyordum. Belki de kâbus görüyorsa dün gece benim gördüğüm o kâbusa da açıklık getirebilirdi. Ben bu düşüncelere dalmışken adam bir anda yarı baygın gözlerini fal taşı gibi açıp bana dikti. O ana kadar bir çift yeşil gözün bu denli açık bir renkte olabileceğini düşünmemiştim.",
+          "“Beni kurtarmaya mı geldin, genç adam?” diye sormuştu ihtiyar.",
+          "“Neden kendini kurtarmıyorsun, ihtiyar?”",
+          "“Nasıl kurtarabilirim ki? Görmüyor musun ne haldeyim?”",
+          "Anlayamadım, adamın içinde bulunduğu zorluğu kavrayamadım. Çok da derin olmayan bir nehirde sırtüstü yatıyordu, dalgalar onu sürüklemeye bile yetmiyordu. Sanki dalgalar onu nehirden aşağı büyük bir hiddetle sürükleyip kayalara vuracakmış gibi sıkıca bir dal parçasına tutunuyordu. Elinde tuttuğu şarap şişesi çoktan birden fazla kez boşalmış, yeniden dolmuş olmalıydı. İçinde nehrin pis sularından başka bir şey olması mümkün değildi. Adam nehrin sularını içerken sanki cennet bahçesinden şarap yudumluyor gibi bir yüz takınıyordu. Nasıl bir halde olabilirdi ki bu adam? Kötü bir halde olsa bile kurtulması pek de zor olmazdı.",
+          "“Kalkmayı deneyebilirsin…” demiştim adama.",
+          "“Hah…” diye kıkırdamıştı sivri dişlerini göstererek. “…Genç bir adam, yolda denk geldiği bir ihtiyarla nasıl da dalga geçiyor. Lütfen, genç adam… Benimle dalga geçmeyi bırak da elini uzat.”",
+          "Öyle de yaptım… Nehre iyice yaklaşırken omzuma attığım zırhımı ve çuvalımı nehrin kenarında bıraktım. Ağır adımlarla nehre girdiğimde nehrin o kısmının ayak bileğimi ancak geçtiğini fark ettim. Nehrin dibindeki sivri kayaları umursamaksızın yaşlı adama gidip ona elimi uzattım. Yaşlı adam elimi sıkıp ayağa kalkınca epey minnettar bir şekilde teşekkür etti. Islak vücuduyla bana sıkıca sarılıp dualar etti. Sarılırken adamın saçlarının arasına dolanmış yaprakların yüzüme çarptığını hissedebiliyordum.",
+          "“Sen olmasaydın, genç adam… Sen beni kurtarmasaydın orada çürüyüp gidecektim.”",
+          "Ne diyeceğimi bilemedim. Belki de bugünden başlamıştı Tanrı beni mükâfatlandırmaya… Artık insanlar bana karşı daha minnettar, daha cömert olacaklardı, kim bilir? İçime doğan bir özgüvenle adama nereye gideceğini sordum. Ona eşlik edip edemeyeceğimi de…",
+          "“Yolumuz aynıdır, genç adam. Zaten yakında tek bir kasaba vardır… Başka bir medeniyet de bulamazsın buralarda. Lütfen… Lütfen bana eşlik edin.”"
+        ]
+      },
+      {
+        "no": 3,
+        "baslik": "Bölüm 3 — Günahsız Bir Adam",
+        "tarih": "2026-12-13",
+        "metin": [
+          "Omzumda taşıdığım zırh parçalarımın tıngırdaması eşliğinde yolculuğumuza devam ettik. Yaşlı adam yol boyunca nehir suyuyla dolu şarap şişesini yudumlamaya devam etti. Arada bir ağzına dolan yaprak ve dal parçalarını ağzından, dişlerinin arasından çıkarıp yere attı; toz toprağı yere tükürdü.",
+          "“Kutsal bir görevden geliyor olmalısınız, genç adam…” Yeşil gözlerini bana dikmişti. Rahatsız ediciydi.",
+          "“Nereden anladınız?”",
+          "Bu soruma cevap vermemişti. Şişesinden bir yudum daha alıp konuşmaya devam etmişti.",
+          "“Başarılı olduğunuzu varsayıyorum.”",
+          "“Hayatta olduğuma göre evet… Başarılı sayılırım.”",
+          "“Size imrendiğimi söylemek isterim. Bendeniz sadece sarhoş bir evsizin tekiyim. Farklı konuştuğum için istenmeyen, istenmediğim için de evden kovulan bir evladım. Yalnızım, empati kurulamam ve sevilemem… Bunların bana yapılması yasaklanmıştır. Üstümdeki rahip cübbesine kanmayın. Ben rahip filan değilim…”",
+          "“Nereden buldunuz peki onu?”",
+          "“İnsanlar güzel konuştuğumu söylediler ve bana da bunu yakıştırdılar.” Öksürüp boğazından çıkardığı balgamı yere attı. Uzun tırnaklarını boğazına doğru atıp oraya sıkışmış bir dal parçasını çıkardı. “İnsanlara yol gösterici olduğumu söylerler. Onlara amaç verdiğim, onları hizaya getirdiğim, inanca çektiğim söylenir fakat ben buna pek inanmam. Ben aslında kimseyi hizaya getirmeye, onlara amaç vermeye çalışmam. Sık konuştuğum söylenebilir ama kendim için konuşurum.”",
+          "“Peki insanlar buna neden inanıyorlar?”",
+          "“Onların umurlarında değil de o yüzden.” Bir de daha sivri dişlerini göstererek kıkırdadı. Sarhoş tavırları hâlâ devam ediyordu oysaki sadece nehir suyu içiyordu. “Sen inançlı bir adama benziyorsun, genç dostum.”",
+          "“İnançlı olmasaydım oradan geri dönemezdim, ihtiyar.”",
+          "“Peki, diğerleri niye geri dönemedi? Onlar yeterince inançlı değiller miydi?”",
+          "“Belki de…”",
+          "“Belki de değillerdi.” Boşalmış şarap şişesine bakıp üzgün bir surat takındı. Ben ise adamın şarap şişesinin bitmesine sevinmiş sayılırdım. “Ben merak ediyorum doğrusu… Geri dönebilmek için onların işlemekten korktuğu hangi günahı işlediniz?”",
+          "“Günah mı?” deyip öfkeyle kılıcıma atıldım. “Sen benim gibi bir azize iftira mı atıyorsun?” Yaşlı bir ayyaşın benim kutsal vazifemi kutsal bir şekilde yerine getirişime laf etmesine izin veremezdim. Öfkeden dönmüş gözlerimle, titreyen elimle kılıcımı kınından çekip yaşlı adama doğrulttum.",
+          "“Ne zamandan beri aziz oldun, genç dostum? İki dakika öncesine kadar kutsal bir amaç uğruna savaşan bir şövalyeydin.”",
+          "“Aziz bir şövalye…”",
+          "“Ah… Özür dilerim, genç adam. Şövalyelerin aziz olabileceğini bilmiyordum.” Ellerini iki yana açtı ve kafasını öne eğdi. “Azizliğinize laf etmek istemedim. Ben… Ben o kutsal yolculuğa çıkıp da yoldan çıkmış çok insan gördüm. Ondan sorarım size.”",
+          "Kılıcımı bir saniyeliğine bile indirmemiştim. Bu yaşlı huysuzun konuyu nereye getireceğini anlamaya çalışıyordum. Adamın niyetinin iyi olup olmadığını anladığım an kılıcımı indirecektim.",
+          "“Ne demek istiyorsun?!”",
+          "“Sizin gibi azizlerin gerçekten az kaldığını söylemeye çalışıyorum, efendim. İnançlarına sadık kalan…” Bunu söylerken yüzünde aşağılayıcı bir tebessüm, gözlerinde ise alaycı bir bakış vardı. “…Sizin gibi insanlar pek az bulunur bu zamanlarda.”",
+          "Kafayı sıyırmış yaşlı bir adamla daha fazla mücadele etmek istemediğimi fark edip kılıcımı kınına soktum. Bugünden itibaren Tanrı tarafından mükâfatlandırılma yoluna girdiğimden dolayı elimi daha fazla kana bulamak istemiyordum. Kılıcımı kınına koyarken yaşlı adam zafer kazanmış gibi rahatladı. Kaşlarını çatıp bir süre adamı süzmek, ona gözdağı vermek istedim. Fakat hiçbir şey adamın umurunda gibi değildi.",
+          "“Teşekkür ederim, ihtiyar. Özlü sözleriniz için…” demiştim.",
+          "“Asıl ben teşekkür ederim. Sizin gibi günahsız, kutsal bir şövalye ile karşı karşıya olduğum için…”",
+          "Günahsız mı? Bu kelimeyi ihtiyara karşı kullandığımı hatırlamıyordum. Ama kulağa hoş geldiğini inkâr etmek de yanlış olurdu. Hiçbir günah işlememiştim… Kutsal yol boyunca kılıcıma sarılarak dualar etmiştim; kan, parçalanmış et parçaları ve kırılmış kemiklerin arasındaki savaş alanına kendimi attığımda ise Tanrı adına her şeyi yapmıştım. Hiçbir günah işlememiştim.",
+          "“Ama…” diye devam etmişti ihtiyar. “…Merak ederim doğrusu. Nasıl olur da sakinliğinizi koruyabildiniz? Aylar boyunca çöllerde savaşırken nasıl olur da dizginleyebildiniz erkekliğinizi? Nasıl zinaya düşmediniz, merak ederim. Onca çöl güzeli kölenin olduğu bir yerde kendinizi nasıl dizginlediniz? Sonuçta onlar gelselerdi köylerimizi yakarlar, kadınlarımıza tecavüz ederler, erkeklerimizi ayaklarının altına alırlardı. Çocuklarımızı katlederler, kendi çocuklarını doğurarak yeni bir çağ başlatırlardı.”",
+          "“Ben…” diye cümleye başlamış fakat devamını getirememiştim. Hayır, bu günahlardan hiçbirine düşmemiştim. Hiçbir zaman sahip olduğum kutsalların dışına çıkmamıştım. Kafamı göğsüme gömmüş, sonsuz huzuru içimde aramıştım. Ama… Ama dün gece olanlar aklıma gelmişti bir anda. Ay ışığının altında, üstüme çıkan o sopsoğuk bedeni… Alevleri söndüren o alımlı, başa çıkılamaz kadını… Hayır, sadece bir rüya olmalıydı fakat… Fakat o an o kadar gerçekçiydi ki aklımdan çıkmıyordu. O anki duygularım, şu an ayağımın altında hissettiğim topraktan daha gerçekti.",
+          "“Evet, dinliyorum. Siz…”",
+          "“Ben evli bir adamım, ihtiyar. Güzeller güzeli, gencecik bir karım var, evde bekler beni kendisi…”",
+          "“Tek başına mı? Gencecik kızcağız… Kocasız mıydı bunca aydır, tek başına?”",
+          "Dişlerimi sıktım. Adamın ne ima etmeye çalıştığını pekâlâ anlayabiliyordum. “En yakın dostumladır kendisi…” diyerek başladım konuşmaya. “Karım, o arkadaşımın evinde kalmakta, onun tarafından bakılmaktadır. Merak etmeyin… Karıma bir şey olmaz, ihtiyar.”",
+          "“En yakın dostunuz karınıza bakar ha… Ne büyük gönüllü bir adamdır kendisi.”",
+          "“Öyledir… Kendisi pek marifetli bir soyludur. Savaşa gitmemi de teklif eden odur. Geri döndüğümde inanılmaz bir zenginlik yaşayacağımı söylemiş, beni ikna etmiştir.”",
+          "“Ha…” demişti yaşlı adam, çenesini kaşımaya başlamıştı. “Çok ilginç…”",
+          "“Ne ilginç?”",
+          "“Zenginliğin ne olduğunu biliyormuş gibi görünüyor o adam.”",
+          "“Ne demek istiyorsunuz?”",
+          "“Güveniniz doğrusu… Karınıza olan güveniniz…” Konuşmaya, sözünü kesmeye çalışmıştım fakat ihtiyar büyük bir keskinlikle beni susturmuştu. O ayyaşı ilk kez kendinden emin ve bu kadar ayık görüyordum. “…İnançlı bir adam olduğunuzu söylemiştiniz, değil mi?”",
+          "Cevap vermemi bile beklemedi. Konuşmaya devam ederken çenesinin altını kaşıyordu. Uzaklara dalmış gözleriyle boşluğa bakıyordu. Kafasından geçen düşünceleri zihninin neresinden çekip çıkardığını merak ediyordum.",
+          "“İnançlıysanız, yüce lordumuzun adaletine de inanıyorsunuzdur, değil mi?”",
+          "“Kesinlikle…”",
+          "“O zaman karınıza güvenmeniz pekâlâ normaldir, aziz genç adam… Tanrı, hiçbir yerde adaletini dağıtmaktan sakınmaz. Bunu ben birinci şahıs olarak birçok kez deneyimlemişimdir. Sizin gibi karısına sadık, hiçbir günah işlememiş sevdiği kuluna da aldatılma acısı, ihanet acısı kesinlikle yaşatmaz.”",
+          "Evet… Hiçbir günah işlemedim. Bunu ayyaşa onlarca defa söyledim ama… Ama bir anda ihtiyar yeşil gözlerini bana dikince ruhumun derinliklerinden bir pişmanlık hissi yükseldi. Dün gece… Dün gece yorulmuş, alev alev yanmakta olan beni soğutan o ay ışığının altındaki kadın aklıma geldi bir anda. Cadı… Hayır, o sadece bir hayaldi fakat… Fakat o denli gerçekçi hissettiriyordu ki. İhtiyar konuşmaya devam etti.",
+          "“Ama unutmayın ki Tanrı'nın adaleti iki taraflıdır. Eğer herhangi bir ihanette bulunsaydınız, Tanrı da size ihanet edilmesini kesinlikle sağlardı. Bundan da emin olmalısınız… Eğer karınızı aldatmış olsaydınız, o da sizi aldatmış olurdu mutlaka… Ama siz inancınızla ona güvendiniz, değil mi?”",
+          "“Evet…” demiştim kendimden epey emin bir şekilde. İhtiyar boşalmış şarap şişesini cübbesinin içindeki bir yere sokarken bir anda yerinde durdu.",
+          "“Emin misiniz?”",
+          "Yoksa bu ihtiyar bir şey mi biliyordu? Uyuduğum nehre çok da uzak olmayan bir nehirde mahsur bulduğum bu adam, dün gece görmemesi gereken bir şeyler mi görmüştü? Yoksa aynı kâbustan bir parça mı görmüştü?",
+          "Yaşlı adamın bilgelik akan gözleri, ki sahte ve alaycı bir bilgelik olduğu pekâlâ aşikârdı, üzerime dikilmişken düşüncelerimi toparlayamıyordum. Eminim demek istiyordum fakat ağzımdan o kelimeler çıkamıyordu. Kadının yaralı omzuma dokunup beni iyileştirdiğini, yanmış göz kapaklarımı soğuk bir buz gibi rahatlattığını hatırlayabiliyordum.",
+          "Dün gece yaşanan her şeyin yüzyıllar boyunca bulamadığım bir mutluluk, bir zevk gibi beni sarıp sarmaladığını hatırlıyordum. Bunlar bir rüya olmalıydı…",
+          "“Eminim…” demiştim yutkunarak.",
+          "“Emin olmanıza sevindim, genç adam… Eviniz bu yolun ilerisindedir. Ben buradan sonrasında kendi yoluma, kendi ayyaşlığımla gidebilirim. İnançlı, aziz bir şövalye ile tanışmak benim için bir onurdu. Sizin gibi inançlı adamlar olmasa benim gibi yaşlı bir ayyaş nasıl var olabilir ki? Beni siz kurtardınız, genç adam. Minnettarım… Bütün hayatım pahasına minnettarım… Tanrı'nın adaleti üzerinize olsun.”",
+          "İhtiyar adam bir anda yolunu değiştirirken şaşkınlıkla arkasından bakakalmıştım. İçime düşen kurt beni yol boyunca kemirecek gibi gözüküyordu. Hayır… Yüce adalete inancım sorgulanamazdı fakat… Fakat o… Ay ışığının altındaki kadın… O kadınla gerçekten bir şey yaşadık mı? Bilmiyorum… Ah… İçime kurt düşeceğini söylemiştim. Duygular, düşünceler kafamı kemirmeye başladı. Lanet olasıca ayyaş adam. Adam hiçbir şey söylememiş olmasına rağmen savaştan yorgun düşmüş bu zihnim bir anda karanlığa düştü. Tanrı'nın koyduğu kanunlardan birini çiğnemiş olabilir miydim? İnancım… O seslerin inancımı benden koparmaya çalıştıklarını biliyordum. Öyle düşünüyordum… O seslerin Ay'ın ışığının altındaki bir kadın tarafından bana fısıldandığını biliyordum. Tanrı… Tanrı'nın içime bıraktığı dürtülerin o seslerden uzak durmam gerektiğini söylediğini biliyordum. Ama ben… Ben gafil avlandım… Ay ışığının altındaki o kadına gittim. Gerçek değildi… O kadın gerçek değildi fakat… Fakat o kadın gerçek değilse inançlı dürtülerim beni neden uyarıp durmuşlardı ki?",
+          "Delilik beynime nüfuz ederken ihtiyarın yeşil gözleri gözümün önünde canlanıyordu. Yeşilliklerle dolu ormanın neresine baksam sanki o gözler beni izliyordu. Zihnimi dinlendirmem gerektiğini bildiğim için mırıldanmaya başladım. İlahilerin ilahisini mırıldanırken dişlerimi sıkıca sıktım… Kırarcasına sıktım… Çünkü başka bir şey düşünmemeye çalışıyordum. Akşam olana kadar yolculuğuma devam edecektim."
+        ]
+      },
+      {
+        "no": 4,
+        "baslik": "Bölüm 4 — Ay Işığının Altında",
+        "tarih": "2026-12-13",
+        "metin": [
+          "“Lanet olsun…”",
+          "Yanan odunların çıtırtısı eşliğinde gökyüzüne ulaşan kara bulutlar bütün göğü kaplıyorlardı. Yanmış etin kokusunu her yerden tanırdım. Vücudunun yağı akmaya başlayınca ateş harlandıkça harlanır, o insanın özü de asıl o zaman kömür kokusuyla karışarak yayılmaya başlardı. Bunu bilirim… Günahkârlar yakılırken ben hep izlerdim.",
+          "Çarmıha gerilerek ateşe verilmiş kadından kopan kül parçaları yüzüme vururken hâlâ olayın şokundaydım. Ay ışığının altındaki evimizin önünde yanan bu kadının etrafı küçük bir insan kalabalığıyla doluydu. Yanmış derisi kabuklaşmış, etinden geriye pek bir şey kalmamıştı. Kömüre dönmüş yüzünün boynu bükük duruyordu. Acı içinde çığlık atmaktan çenesi açık kalmış, yanaklarındaki yanmış deri iyice gerilmişti… Bomboş göz çukurlarıyla pişmanlık içinde ayağının altındaki kül olmuş odunları izliyordu. Hafifçe esen rüzgâr tek tük kalan yanmış deri parçalarını havada sallandırıyor, saniyelik de olsa kara dumanları uzaklaştırıyordu.",
+          "Bir anda ayıldım… Mırıldandığım ilahilerin ilahisini bir anda tükürüp dişlerimi sıktım. Sıcaktan gözlerimden akamayan gözyaşlarıyla içten içe boğulurken öfkeyle tırnaklarımı kafamdaki saçlara geçirip yolmaya başladım.",
+          "“Olamaz… Hayır, olamaz…” diye hayıflanıyordum. “Bu başımıza gelmiş olamaz! Güzeller güzelim! Bu halde olamazsın! Lütfen… Lütfen bu yaşanmadı de!”",
+          "Harlandıkça harlanan alevlerin kırmızısından başka bir şeyi zar zor seçebiliyordum. Gökyüzündeki o hain ay… Beni lanetleyen Ay bile kan dolmuş gözlerimle bakınca kıpkırmızı gözüküyordu.",
+          "“Dostum…” demişti sadık dostum. Çocukluk arkadaşım… Bu yola çıkmama vesile olan adam… Elini omzuma koymuş, beni rahatlatmaya çalışıyordu. “…Adını temizledik. Bu kadın bir cadıydı…” Bunları söylerken bir kadının neden cadı olarak damgalanabileceğini biliyordum. En büyük neden hep zina olmuştu ve… Ve de… Dostum konuşmaya devam etti. “Bu kadar erken döneceğini bilmiyorduk. Buna denk gelmen büyük bir talihsizlik oldu. Sakın kendini çok yıpratma, eski dostum. Tanrı, bu yaşadıklarını biliyor ve seni kesinlikle cennetinde mükâfatlandıracaktır. Senin gibi aziz bir adama yapılacak şey değildi bu.”",
+          "Dişlerimi sıkmaktan ağzıma dolan kanın tadını alabiliyordum. Ellerimi saçlarımdan çekerken parmaklarımın arasının saçlarımla dolup taştığını hissedebiliyordum. Umursamadım… Sadık dostumun elini omzumdan çekerken ateşin içinde beliren bir çift yeşil göz gördüm. İhtiyar ayyaşın gözleri bana dikilmişti. Ateşin içinden bana bakıyorlardı. Şerefsiz! Ateşin içinde nasıl da kendine yer bulmuştu… Nasıl da şarabını içiyordu. Bu sefer içi kül ve gözyaşı doluydu.",
+          "İnançlıyım… Ne kadar o gözler beni sorgulasalar da ben inançlıyım. Lanet olsun ki inancım beni bir kez daha test ediyor. Tanrım bir kez daha beni test ediyor. Önceki sınavı geçemedim… O ay ışığının altındaki kadınla birlikte oldum diye bunların hepsi başıma geliyor, biliyorum. Ayyaş! Biliyorum! Sana neyi bildiğimi göstereceğim!",
+          "Kutsal kılıcımı büyük bir güçle çekip boynuma dayadım. “Benim yüzümden oldu, Tanrım. Sınavını geçemedim, özür dilerim… Bir kadına kandım, bir ayyaşı takip ettim! Kahretsin!”",
+          "Kılıcın soğuğu boynuma değerken insanların bağrışmalarını duydum. Onlara şans diliyorum… Ateşin içindeki yeşil bir çift göz tarafından parçalandıkları zaman onları göreceğim. Diğer tarafta, merakla onları bekleyeceğim. Onların hikâyelerini dinlemek için can atacağım. Bakalım onlar inançlarının sınavlarını geçebilecekler mi? Bakalım! Onlar! Bir çift yeşil gözü görebilecekler mi? Bakalım! Onlar! Ay ışığının altındaki kadından kurtulabilecekler mi?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kitap-1797159282341",
+    "baslik": "Canavar",
+    "tur": "Karanlık Fantastik",
+    "seri": "Uğursuz Kısa Hikayeler",
+    "durum": "Tamamlandı",
+    "kapakRenk": "#2c3545",
+    "kapakGorsel": "kapak7.png",
+    "ozet": "“Canavar”, geçmişinin yükü altında ezilen bir adamın, kendisini iyileştirebilecek bir varlığa ulaşmak için karanlık ve tekinsiz bir ormanda verdiği amansız mücadeleyi anlatır. Ancak aradığı şifaya yaklaştıkça, kaçmaya çalıştığı canavarın belki de ormanın derinliklerinde değil, kendi içinde saklandığını keşfeder.",
+    "bolumler": [
+      {
+        "no": 1,
+        "baslik": "Bölüm 1 — Canavar",
+        "tarih": "2026-12-13",
+        "metin": [
+          "Büyük bir uğultu vardı ormanın içinde. Esen rüzgârların hiddetiyle sarsılan o devasa yaprakların çıkardığı hışırtılardan adam, kendi çıkardığı sesleri bile zar zor duyabiliyordu. Kapkaranlığa gömülmüş ormanın dallarının arasından geçerken bastığı dalların birer kemik gibi kırılması onu rahatsız ediyor; büyük bir hiddetle esen her bir rüzgârın, bir canavarın leş kokan kükremesi gibi yüzüne çarpması adımlarını yavaşlatıyordu.",
+          "“Başarabilirim…” diye fısıldadı ormanın içine doğru. Orman, bu kelimeleri kabul etmedi bile. Dallar bir kez daha büyük bir rüzgârla sarsıldı. Bir kez daha yüzüne o sımsıcak rüzgâr, bir canavar nefesi gibi çarptı.",
+          "Yorgun düşmüştü, kollarıyla sarıldığı tüfeği zar zor tutabiliyordu. Adımlarını atarken bacaklarını birer kazık gibi toprağa çakıyor; önüne çıkan dalları omzuyla deviriyordu. Bir süre daha o kapkaranlık ormanın içinde yürümeye devam etti. Çabalamaya devam etti. Gücünün tükeneceğini, o yolun sonunda onu bekleyen şeyin mahvoluşu olacağını bilmesine rağmen devam etti.",
+          "Ağaçların arasındaki bir boşluğa gelene kadar da yürümeye devam etti. Ay ışığının düşerek karanlığı aydınlattığı bir açıklıktı orası. Sarmaşıklar ve dallar, birer küçük el gibi o aralığa uzanırken Ay ışığı, ağaç dallarının arasına örülmüş örümcek ağlarını parıldayan bir şekilde gözler önüne seriyordu. Adam, Ay ışığının altındaki o boşlukta soluklanırken kafasını kaldırıp çok çok uzaktaki gökyüzüne baktı. O kadar yaprağa, o kadar gökyüzüne doğru uzanan doyumsuz ağaca rağmen kafasının üstündeki o koskocaman, göğü kaplayan Ay'ı görebiliyordu.",
+          "O gece Ay'ın bütün bir yüzü gözler önündeydi ve bütün çıplaklığıyla orada duruyordu. Ay'ın etrafındaki gittikçe soluklaşan beyaz halkalar, Ay'ın kudretinin yanında ışıkları sönmeye yüz tutmuş yıldızlar, uzayın karanlığı… Hepsi, izlenmenin açlığına düşmüş bir fahişe gibi orada dikiliyorlardı. Belki de gök… Onun o acınası hâlini keskin bir şekilde izlerken ona bir şey anlatmaya çalışıyordu. Yolu bitirmeyip geriye dönmesini mi? Belki de o an göğün tam kendisi ona kaçması gereken yeri gösteriyordu. Ona belki de, *“İleride senin için bir şey yok… Yeryüzü sana göre değil…”* demeye çalışıyordu. Ay onu karanlıkta tutmak, yıldızlar ona yol göstermek, bitmek bilmeyen o karanlık ise huzur vermek istiyordu. Bir erkeğin isteyebileceği her şey bu değil miydi zaten?",
+          "Bu… Bu bir göğe çağrı mıydı? Yoksa bu yeryüzüne bir yergi miydi? İçinde hasetten bol bol bulunduran bir yergi… Gök, bu adamı hasedini dindirmek için kullanıyor olabilir miydi? Nefes nefese kalmış o adam için hangisinin önemi vardı ya da hangisinin bir önemi olmalıydı? Tek bildiği bir şey vardı, o da yola çıkış amacıydı. İdeali, dini ya da kutsal herhangi bir şeyi… İlerlemeye devam etmesi gerektiğine dair söylenen ninniler ve kulağına babasının bıçakla bıraktığı bir iz.",
+          "Kulağındaki kesiğe elini attı. Küçüklükten kalma bir yaraydı. Kulağı kanarken ve evden kovulduktan sonra sokakta yatarken bir kedi tarafından yalanıp temizlenmişti. İyileşmesi günler almış, ağrılı geçen günlerin anılarıyla vücudunda bırakılmış olan bu iz onun için inancının bir emaresi olmuştu. Elini bir kez daha kesik kulağına attı. Kendine olan inancını toparladı. *“Ne olduğumu biliyorum…”* diye geçirdi içinden ve yere tükürdü. Gök ona bakarken, göğün tam önüne… *“Yürümeye devam etmeliyim.”*",
+          "Göğün ışığının altından çıkıp kendini ormana attı. Göğe yaptığı hakaretten sonra adımlarını daha da hızlandırmaya, Ay'ın ışığının altından daha hızlı kurtulmaya çalışıyordu. Gök, geri dönüp hesap sormadan önce olabildiğince uzaklaşmak istiyordu.",
+          "Hayır! Ondan korkmuyordu. Hayır! Bildiği tek bir şey vardıysa devam etmesi gereken yolda daha fazla zorlanmak, zaman kaybetmek istemediğiydi. Hesaplaşması gereken bir şeyin olduğu düşüncesi onu geceleri uyutmazken, kafasını bir farenin peyniri kemirmesi gibi kemirirken o daha fazla zaman kaybedemezdi. Kaybetmemeliydi.",
+          "Nefes nefese attığı adımları hiddetlendikçe gittiği yol daha da acı verici olmaya başladı. Orman bir canavarın ağzına döndükçe gök kızıllaşmaya başladı. Gölgeler daha da karanlığa gömülürken sivri dallar birer kazık gibi yolu kapatıyorlardı. Dallar daha da sivriliyor, yapraklar daha da kalınlaşıyordu. Arada bir homurdanma gibi esen rüzgâr daha sık yüzüne vuruyordu. Üstüne bastığı dallar kemik gibi kırılırken artık ayaklarına daha çok yara açıyorlardı. Parçalanmış çizmelerinin arasından akan kanlar yerdeki küçük su birikintilerine dağılırken göğün renginden dolayı kırmızıya bürünmüş birikintiler daha da koyu bir kızıla boyanıyorlardı. Çamurlu zemine her kazık gibi çaktığı adımdan sonra ayağını her çekişinde zeminden etrafa kıpkırmızı renge bürünmüş çamur parçaları, parçalanmış et parçaları gibi savruluyor; kan kaybetmenin verdiği yorgunluk adamın başını döndürmeye başlıyordu.",
+          "Çatal gibi uzanan dallar artık yüzüne doğru gelmeye başlamışlardı. Adamın kısa boylu olduğunu fark etmiş olan dallar yavaş yavaş boylarını kısaltırken adam şapkasını gözlerinin önüne doğru çekti, dalların gözlerine gelmesini engelleyebileceği kadar engelledi.",
+          "Şapkası gözlerinin önüne düşmüşken görebileceği tek şey ezdiği o çamurlu topraktı. Daha önce de durmadan ezip durduğu, ezdikçe suyunu çıkardığı o toprak. Tıpkı zamanında onurunu ezdiği gibi, insanlığını ezdiği gibi eziyordu. Tek farkı, ezerken çıkardığı rengin onurunun ve insanlığının renginden farklı olmasıydı.",
+          "Ayağını bir kez daha kazık gibi toprak zemine sapladı fakat bu sefer ayağını geriye çekemedi. Zorladı… Tüfeğini zemine saplayıp ondan güç alarak ayağını o pis çukurdan çıkarmaya çalıştı fakat bir türlü kurtaramadı. Oysaki onurunu ayaklarının altında ezerken zorlanmamıştı bile. Oysaki ayağını, insanlığını ezerek deştiği göğsünden çekerken yorulmamıştı bile. Nefesi bile kesilmemiş, damarlarında akan kan hızlanmamıştı. Kaşları çatılmamış, yüzü ekşimemişti.",
+          "“Şerefsiz! Ahlaksız! Tanrı'nın üzerine ceza yağdırdığı lanet olasıca şey!” diye bağırdı. Vücudundaki bütün gücü kullandı. Ayağını çamurdan çıkarmak için bütün vücudunu yukarı attı, dişlerini sıkarak gücünü sonuna kadar kullanmaya çalıştı. Kendini öylesine sıkıyordu ki nefesi kesilmiş, boğazındaki ve alnındaki damarlar şişmiş, dişleri sıkılmaktan parçalanacak hâle gelmişti. Diş etlerinden akmaya başlayan kanın tadı ağzına dolarken anılar kafasında bir kez daha canlandı.",
+          "O gün de dişlerinden kanlar akıyordu. O gün de kendi kanında boğulurken küfürler ediyor, lanetler okuyordu. Bıkkınlık verecek kadar bitmek bilmeyen bu kader oyunu adamın asabını göklere kadar çıkarırken öfkeden bağırmaya başlamıştı.",
+          "“Gene mi kan!” diye bağırdı ağzının kenarından köpürmüş kanlar taşarken. “Gene mi?”",
+          "Ağzına, dişlerini sıkmaktan dolayı dolan kanları o gün de tükürdüğü gibi tükürdü. Kana bürünmüş dişler, arkalarından büyük bir salyayla taşıdıkları kanlı balgamla birlikte zemine düştüklerinde çamur onları aç bir canavar gibi özümsemeye başlamıştı. Toprak eskisine göre daha fazla yumuşamış, adamın ayağı daha da derine gömülmeye başlamıştı.",
+          "Bir canavarın kanlı boğazından gelen bir kükreme gibi esen rüzgâr bir kez daha ormanın içinden geçerken bir sürü dal parçalanıp etrafa saçıldı. Kırmızı gök, parçalanmış dalların arasından bir sis gibi adamın etrafına yayılırken adam sırtüstü çamurlu zemine düşmüştü.",
+          "Göle atılan bir taş nasıl su sıçratıyorsa adam da çamurlu zemine düştüğünde etrafa kıpkırmızı çamur parçaları yayılmıştı. Çamurlu zemine düştüğünde toprağın kokusu iyice burnuna sinmişti. Çürük et ve küf kokuyordu. Elini zemine koyup burnunu bir an önce zeminden olabildiğince uzaklaştırmak istiyordu.",
+          "Elini toprak zemine attı, şapkasını kafasındaki yerine iyice oturttu. Tam yerden kalkacaktı ki toprağı tutan elinde büyük bir acı hissetti. Eline doğru baktığında kocaman bir çıyanın elini zevkle ısırdığını, ısırdığı eli koparmak için bütün vücudunu toprak zeminde kıvır kıvır dans ettirdiğini gördü. İrkilip çıyana bir yumruk attı. Çıyanın kulakları kanatan bir ıslık gibi olan çığlığını duyunca daha da irkildi. Çıyanı alıp uzaklara attı.",
+          "Islığın bütün orman boyunca yayılmasıyla toprakta küçük deliklerin açıldığı görülür olmuştu. Adam aynı acıyı ayağında hissetmeye başlayınca hemen kendini yukarı attı. Topraktan sürünerek çıkan çıyanlar adama doğru sürünmeye başladıklarında adam tüfeğine elini attı ve kol kadar olan çıyanlara ateş etmeye başladı. Atılan her bir mermi ormanın ölü sessizliğinde kayboluyor, vurulan çıyanlar dostları tarafından yenirken bazıları hâlâ adama doğru yürümeye devam ediyorlardı. Bu çıyanların rengi kırmızıydı, ağızlarının kenarında dört dişleri vardı, gözleri sekiz taneydi, kuyrukları simsiyahtı… *“Canavara yaklaşmış olmalıyım.”*",
+          "Mermisi bitmeye yakındı. Son iki mermisini de tüfeğe koyduktan sonra ateş etmeden önce durdu. Ayağının kanamaya başladığını hissedebiliyordu. Toprağın altında, o çıyanlarla gömülü olan ayağının canlı canlı yendiğini, damarlarının koparıldığını, kemiğinin sıyrıldığını hissedebiliyordu. Acıdan artık düşünemiyor, nefes alamıyor, koklayamıyordu. “Kahretsin!”",
+          "Tüfeği bacağına doğrultur doğrultmaz ateşledi. Bacağının büyük bir kısmı koparken acıyla büyük bir çığlık daha attı. Patlayan bacağından etrafa saçılan et ve kan parçalarının peşinden çıyanlar koşarken adam bir kez daha tüfeğini bacağına doğrulttu. Kan kaybından başı döndüğü için tüfeğinin ucunu üstünde tek tük et barındıran kemiğe doğrultamıyordu. Şansına güvenerek ateş etti ve kopan bacağıyla yere yüzüstü düştü. Tüfeğinden güç alıp ayağa kalkarken çıyanlar çoktan toprağın içindeki eski yerlerine gömülmüşlerdi.",
+          "“Bunu mu istiyordunuz ha! Orospu çocukları! Benden bir parça mı?”",
+          "“Canavar!” diye bir ses işitildi ormanın içinden. Aynı canavarın sesiydi fakat daha kadınsıydı. Daha anlaşılırdı. Aynı pis kokuya ve aynı bunaltıcı sıcaklığa sahip olmasına rağmen.",
+          "Adam şapkasını kaldırdı ve ormanın içine baktı. Duyduğu şeyden emin olmaya çalıştı. Gözlerini kıstı, tüfeğine sarıldı. Ormanın dallarından aşağı doğru sarkmaya başlayan örümcek sürüsü adamın omzuna dokunurken adam yürümeye devam ediyordu. “Siz de ne istiyorsunuz ha!” diye bağırdı adam bir kez daha. Örümcekler adamın omzunu ısırmaya başlayınca adam hareketlerini hızlandırmaya başladı. Bir yandan omzu ısırılırken bir yandan da tüfeğinin verdiği güçle koşmaya çalışıyordu.",
+          "Yüzüstü yere düştü. Örümceklerin omzunu bırakmayacağını anlayan adam büyük bir kudretle ayağa kalkıp koşmaya devam etti. Ormanın içindeki karanlıkta dallardan dallara atlayan küçük gölgeleri umursamadı. Gökte uçarken yeryüzüne devasa bir gölge bırakan o yaratığı umursamadı. Yoluna çıkan çıyanları umursamadı. Onlara… Onlara verebilecek bir şeyi kalmamıştı.",
+          "Kocaman bir rüzgâr bir kez daha iğrenç bir nefesle esince örümcekler, dallar, toprak… Hepsi uçup çok uzaklara doğru gitmişti. “Başarmak zorundayım… Bilmek için…” dedi ve silahını bir kez daha zemine saplayıp rüzgâra karşı koyarak yürümeye başladı. Bu rüzgâr öncekilerden daha da uzun sürüyor, bitmiyordu. Adam ağzına dolan rüzgârın onu zehirlediğini, yüzüne çarpan sert rüzgârın nefes almasını zorlaştırdığını biliyordu. Öleceğini hissetmesine rağmen yürümeye devam ediyordu. “Kafamdaki belirsizliklerden kurtulmak için… Kurtuluş için! Kurtuluş için!”",
+          "Adam daha fazla adım atamadığını fark etti. Ya kan kaybından ya da nefes alamamaktan dolayı öleceğini hissediyordu. Gözlerinin yavaşça kapandığını, bir uyuşukluğun ve soğuğun bütün vücuduna yayıldığını hissediyordu.",
+          "“Pes etmeyeceğim! Ölsem bile… Başaramasam bile pes etmeyeceğim!” diye bağırdı adam ormanın içine doğru. Dizlerinin üstüne düştü ve tüfeğine sıkıca sarıldı. “Pes etmeyeceğim…”",
+          "Ruhunun yavaşça söndüğünü hissederken bir mucize gerçekleşti. Rüzgâr önce yavaşladı… Yavaşladı… Adam rüzgârın yavaşladığını fark edene kadar rüzgâr dinmişti.",
+          "*“Başaramayacaksın… Sen… Sen bir canavarsın. Sen burada istenmiyorsun! Sen aşağılıksın!”* diye bir nefes fısıldandı adamın kulağına. *“Anlamıyorsun…”*",
+          "“Anlatmıyorsun.”",
+          "*“Seni koruyorum…”*",
+          "“Ben… Eğer ben bir canavarsam,” dedi ve rüzgârın dinmesini fırsat bilerek yürümeye devam etti adam. O esintinin kaynağına ulaşmak üzere olduğunu hissedebiliyordu. “Beni neyden koruyorsun?”",
+          "“Kendinden…”",
+          "Adam boğazına dolan kanı zemine kustu. Yaşla dolan gözlerinin yuvalarından fırlayacağını, kalbinin duracağını sanmıştı. “Lütfen koru… Beni benden koru…”",
+          "Adam kafasını bir kez daha kaldırıp uzaklara bakınca ormanın sonuna yaklaştığını fark etti. Orada masmavi sulara bürünmüş bir gölün olduğunu, gölün üstünde de siyahlara bürünmüş bir şeyin oturduğunu gördü. “Şifacım o olmalı…”",
+          "“Lütfen gelme… Beni korkutuyorsun.” Sese yaklaştıkça canavarın sesi daha da inceliyordu fakat o kulak acıtan tını kaybolmuyordu.",
+          "“Ama şifaya ihtiyacım var…”",
+          "“Canavarlara şifa vermiyorum.”",
+          "“Pişmanlıktan; göğsü kavrulmaktan mahvolmuş, kanı sevgisizlikten donmuş, ruhu soğuktan kırılmış ve zihninin en küçük parçası bile parçalanmaktan un ufak olmuş bir canavara bile mi? Lütfen… Lütfen bu kadar yolu boşuna geldiğimi söyleme.”",
+          "“Üzgünüm…”",
+          "“Daha erken gelmeliydim, biliyorum…” dedi ve adımlarını hızlandırdı. “Daha önce çağrıya kulak vermeliydim. Karanlık göz bebeklerimdeki damarlara kadar işlenmeden önce…” Bir kez daha öksürdü ve boğazından akan kanlar ağzından boynuna doğru akmaya başladı. “…kaybolmadan önce.”",
+          "“Geri dön!”",
+          "Ormanın içinden çıkmaya çok yakınken bir ninni sesi duymaya başladı. Birçok şefkatli kadının aynı anda söylediği bu ninni adamın karanlık ruhunda beyaz bir leke açmayı başarmıştı. Sese yaklaştıkça bu beyaz leke ruhunda daha çok yayılıyordu. Adamın gözleri dolmuş, sesi duymak hareketlerini hızlandırmıştı. Umut bir kez daha adamda filizlenmiş, gücünü yeniden hisseder olmuştu.",
+          "Ormanın içinden çıkınca gölün üstünden yansıyan Ay'ın ışığı gözlerini kamaştırmıştı. Gözlerinin kamaşması geçince gölün üstünde açmış olan mor nilüfer çiçeklerini fark etti.",
+          "“Bu da ne?” dedi adam büyük bir şaşkınlıkla. Nilüfer çiçeklerinin üstünde açmış olan etten ağızlar vardı. Kana bulanmış ağızlar sipsivri dişleriyle ninniyi söylüyorlardı. Arada bir kahkaha atıyorlardı. “Olamaz…”",
+          "Gölün üstündeki karanlık siluete baktı. O zamana kadar fark etmemişti fakat o siluetin olduğu yerden bir çiğneme sesi geliyordu. Dişlerle parçalanan etler, kırılan kemikler ve nice ses adamın kulağına ninnilerin arasından ulaşırken adam siyah siluete biraz daha yaklaştı.",
+          "Siluetin sırtı karga tüyleriyle kaplanmıştı. Kendisinden iki kat iri olan bu şey yavaşça yüzünü adama dönünce çürümüş bir geyiğin suratına sahip olduğunu gördü. Ağzının kenarından bembeyaz bir sıvı akarken ağzında bir adamın bacağını tutuyordu. Gözlerinin olması gereken yerlerde simsiyah boşluklar vardı. Tüylü ve sivri pençelere sahip elini ağzına atıp bacağı ağzından çıkardı. Bomboş gözlerle adamı süzmeye devam etti.",
+          "Bir süre sessizlik oldu. Canavar yavaşça ayağa kalktığında altında yatan erkek cesetleri gözler önüne serilmişti. Hepsinin karnı deşilmiş, hepsinin kafası koparılmıştı. Hepsi bomboş gözlerle adama doğru bakarken canavar adama doğru dönmüştü.",
+          "Canavarın göğüs kafesi bir boğanın boynuzları gibi dışarıya çıkmıştı. Canavarın bağırsakları aşağı doğru sarkarken karnındaki kocaman delik bembeyaz bir sıvıyla doluydu. Yapış yapış, iğrenç kokulu bu sıvı, canavar hareket ettikçe yaratığın vücudundan aşağı doğru akmaya başlıyordu. Cesetlerden topladığı o sıvı.",
+          "“Canavar olanın ben olduğumu sanıyordum,” dedi adam, canavar ona doğru yürürken. Atılan her adımda zemin sarsılıyor, ninni söyleyen nilüfer çiçekleri kahkaha atmaya başlıyorlardı.",
+          "Canavar ağzını açınca bir kez daha leş kokusu etrafa saçıldı. “Canavarsın zaten. Şifa edilemez bir canavar…”"
         ]
       }
     ]

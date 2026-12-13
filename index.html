@@ -18,7 +18,7 @@ body.modal-open{overflow:hidden}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
 
-/* arka plan: yavaş hareket eden ışık küreleri + yıldız tozu */
+/* arka plan */
 .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .bg i{position:absolute;width:58vmax;height:58vmax;border-radius:50%;filter:blur(100px);opacity:.16;background:var(--accent);top:-20vmax;left:-15vmax;animation:drift 26s ease-in-out infinite alternate}
 .bg i+i{background:#5b6cff;opacity:.11;top:auto;left:auto;bottom:-25vmax;right:-18vmax;animation-duration:34s}
@@ -85,10 +85,12 @@ button.active-mode{border-color:var(--accent);color:var(--accent);background:col
 .cover.has-img .ct{opacity:0;translate:0 12px}
 .card:hover .cover.has-img .ct{opacity:1;translate:0 0}
 .badge{position:absolute;top:10px;right:10px;z-index:2;background:#000a;backdrop-filter:blur(6px);color:#fff;padding:3px 10px;border-radius:999px;font-size:.72rem;letter-spacing:.06em}
+.badge.b18{right:auto;left:10px;background:#c0392b;font-weight:800}
 .shine{position:absolute;inset:0;z-index:1;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ffffff2e,transparent 55%);opacity:0;transition:opacity .3s}
 .card:hover .shine{opacity:1}
 .cbody{padding:14px 15px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
 .meta{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.series{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 .sum{margin:0;font-size:.95rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .mini{height:3px;background:var(--surface-2);border-radius:3px;overflow:hidden}
 .mini b{display:block;height:100%;background:var(--accent);border-radius:3px}
@@ -119,7 +121,6 @@ button.active-mode{border-color:var(--accent);color:var(--accent);background:col
 .ch.last-read{border-color:var(--accent);background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 16%,transparent),transparent);box-shadow:0 0 22px -6px var(--accent)}
 .tag{color:var(--accent);font-weight:700}
 
-/* okuyucu */
 /* özel kaydırma çubuğu */
 ::-webkit-scrollbar{width:13px;height:13px}
 ::-webkit-scrollbar-track{background:var(--bg)}
@@ -150,6 +151,8 @@ body.focus-mode .ctrl{top:10px}
 @media(max-width:640px){.lbl{display:none}.ctrl{flex-wrap:wrap;top:60px}.chnav{order:5;flex-basis:100%}}
 .pill{font-size:.82rem;color:var(--accent);font-weight:700;padding:6px 14px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
 select{flex:1 1 170px;max-width:260px;min-width:0;text-overflow:ellipsis}
+
+/* okuyucu */
 .rc{max-width:38rem;margin:0 auto;font-size:var(--font-size);line-height:var(--line-height)}
 .rc h2{font-size:1.9rem;margin:6px 0 18px;line-height:1.2}
 .pgi{text-align:center;font-size:.85rem;letter-spacing:.1em;color:var(--muted);margin-bottom:16px}
@@ -162,17 +165,17 @@ select{flex:1 1 170px;max-width:260px;min-width:0;text-overflow:ellipsis}
 body.focus-mode .top{display:none}
 
 .foot{margin:56px 0 28px;padding-top:18px;border-top:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.84rem;color:var(--muted)}
-.flink{background:none;border:none;padding:0;color:var(--muted);text-decoration:underline;font-size:.84rem}
-.flink:hover{color:var(--accent);transform:none}
 
-/* yaş uyarısı */
-.amb{position:fixed;inset:0;z-index:9999;background:#080a0ee0;backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:16px}
+/* +18 uyarı penceresi */
+.amb{position:fixed;inset:0;z-index:9999;background:#080a0ee8;backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
 .amb.open{display:flex}
-.am{max-width:480px;width:100%;background:var(--surface);border:1px solid var(--border);border-top:4px solid #d9534f;border-radius:16px;padding:26px;animation:rise .5s var(--ease)}
-.am .ab{display:inline-block;background:#d9534f2a;color:#ff8a87;border:1px solid #d9534f70;font-weight:700;font-size:.78rem;padding:3px 11px;border-radius:999px;margin-bottom:10px}
-.am h2{margin:0 0 12px}.am p{line-height:1.65;margin:0 0 18px}
-.am .acts{display:flex;flex-wrap:wrap;gap:10px}.am .acts button{flex:1 1 180px;justify-content:center;padding:11px}
-#ageBlockedMsg{display:none;margin-top:14px;padding:12px;border-radius:8px;background:#d9534f24;border:1px solid #d9534f70;color:#ff9c99;font-size:.9rem}
+.am{max-width:500px;width:100%;background:var(--surface);border:1px solid var(--border);border-top:4px solid #c0392b;border-radius:16px;padding:26px;box-shadow:0 30px 70px -20px #000;animation:rise .5s var(--ease)}
+.am .ab{display:inline-block;background:#c0392b2a;color:#ff8a87;border:1px solid #c0392b70;font-weight:800;font-size:.78rem;letter-spacing:.08em;padding:3px 11px;border-radius:999px;margin-bottom:10px}
+.am h2{margin:0 0 6px;font-size:1.35rem}
+.am p{line-height:1.65;margin:0 0 20px;white-space:pre-line}
+.am .acts{display:flex;flex-wrap:wrap;gap:10px}
+.am .acts button{flex:1 1 130px;justify-content:center;padding:11px}
+#gateMsg{display:none;margin-top:14px;padding:12px;border-radius:8px;background:#c0392b24;border:1px solid #c0392b70;color:#ff9c99;font-size:.9rem;line-height:1.5}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.reveal{opacity:1;translate:0 0}}
 </style>
@@ -181,16 +184,18 @@ body.focus-mode .top{display:none}
 <div class="bg"><i></i><i></i></div>
 <div class="bar" id="bar"></div>
 
-<div class="amb" id="ageModalBackdrop" role="dialog" aria-modal="true">
+<div class="amb" id="gateBackdrop" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
   <div class="am">
     <span class="ab">+18 UYARISI</span>
-    <h2>Yaş Doğrulama ve İçerik Uyarısı</h2>
-    <p>Bütün karakterler ve olaylar kurgusaldır. Bu eser 18 yaşından küçük okurlar için uygun değildir; yoğun şiddet, kan, vahşet, işkence ve yetişkinlere yönelik cinsel içerikler barındırabilir. Devam ederek 18 yaşınızı doldurduğunuzu ve bu unsurları kabul ettiğinizi beyan edersiniz.</p>
+    <h2 id="gateTitle">Yaş Doğrulama ve İçerik Uyarısı</h2>
+    <div class="meta" id="gateBook" style="margin-bottom:14px"></div>
+    <p id="gateText"></p>
     <div class="acts">
-      <button class="btn-primary" onclick="confirmAge()">18 Yaşındayım — Devam Et</button>
-      <button onclick="denyAge()">18 Yaşından Küçüğüm — Çık</button>
+      <button class="btn-primary" onclick="gateAccept()">Onayla</button>
+      <button onclick="gateDecline()">Onaylama</button>
+      <button onclick="gateExit()">Çık</button>
     </div>
-    <div id="ageBlockedMsg">Bu site 18 yaşından küçük okurlar için uygun değildir. Lütfen sayfadan ayrılınız.</div>
+    <div id="gateMsg">Uyarıyı onaylamadığın için bu kitabın içeriğine erişemezsin. Devam etmek için "Onayla"yı seçebilir ya da "Çık" ile ana sayfaya dönebilirsin.</div>
   </div>
 </div>
 
@@ -270,8 +275,7 @@ body.focus-mode .top{display:none}
   </section>
 
   <footer class="foot">
-    <span>Tüm karakterler ve olaylar kurgusaldır (+18).</span>
-    <button class="flink" onclick="openAgeModal()">+18 İçerik Uyarısı</button>
+    <span>Tüm karakterler ve olaylar kurgusaldır.</span>
   </footer>
 </div>
 
@@ -285,7 +289,7 @@ body.focus-mode .top{display:none}
 <script src="veri.js"></script>
 <script>
 const $=id=>document.getElementById(id);
-const PK="by_reading_progress_v1",AK="by_age_verified_v1",ALL="Hepsi",LS=[1.55,1.8,2.05];
+const PK="by_reading_progress_v1",ALL="Hepsi",LS=[1.55,1.8,2.05];
 const POSTS=(typeof YAZILAR!=="undefined"?YAZILAR:[]).map(p=>({id:p.id,baslik:p.baslik,isPost:true,bolumler:[{baslik:p.baslik,tarih:p.tarih,metin:p.metin||[]}]}));
 const find=id=>(KITAPLAR||[]).find(b=>b.id===id)||POSTS.find(b=>b.id===id);
 let curId=null,ci=0,pi=0,pages=[],fs=18,lsi=1,focus=false,sel=ALL;
@@ -304,17 +308,38 @@ function show(v){
   $(v).classList.add("on");
   const r=v==="readerView";
   document.body.classList.toggle("reading-active",r);
-  if(!r){focus=false;document.body.classList.remove("focus-mode");$("focusModeBtn").classList.remove("active-mode")}
+  if(!r){focus=false;document.body.classList.remove("focus-mode");$("focusModeBtn").classList.remove("active-mode");$("settings").classList.remove("open")}
   scrollProg();
 }
 
-/* yaş uyarısı */
-function openAgeModal(){$("ageBlockedMsg").style.display="none";$("ageModalBackdrop").classList.add("open");document.body.classList.add("modal-open")}
-function confirmAge(){localStorage.setItem(AK,"1");$("ageModalBackdrop").classList.remove("open");document.body.classList.remove("modal-open")}
-function denyAge(){localStorage.removeItem(AK);$("ageBlockedMsg").style.display="block"}
+/* +18 uyarısı (kitap bazlı) */
+const CK="by_book_consent_v1";
+const DEF_WARN="Bu eser 18 yaşından küçük okurlar için uygun değildir. Devam ederek 18 yaşını doldurduğunu ve içeriği kabul ettiğini beyan edersin.";
+let gateBook=null,gateNext=null;
+const warnText=b=>((b.uyariMetni||"").trim())||DEF_WARN;
+function hashStr(t){let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))|0;return String(h)}
+function consents(){try{return JSON.parse(localStorage.getItem(CK))||{}}catch(e){return{}}}
+function hasConsent(b){return consents()[b.id]===hashStr(warnText(b))}
+function needsGate(b){return !!(b&&b.yetiskin&&!hasConsent(b))}
+function guard(b,go){
+  gateBook=b;gateNext=go;
+  $("gateBook").textContent=b.baslik;$("gateText").textContent=warnText(b);$("gateMsg").style.display="none";
+  $("gateBackdrop").classList.add("open");document.body.classList.add("modal-open");
+}
+function closeGate(){$("gateBackdrop").classList.remove("open");document.body.classList.remove("modal-open");gateBook=null;gateNext=null}
+function gateAccept(){
+  if(!gateBook)return;
+  const c=consents();c[gateBook.id]=hashStr(warnText(gateBook));
+  try{localStorage.setItem(CK,JSON.stringify(c))}catch(e){}
+  const go=gateNext;closeGate();go();
+}
+function gateDecline(){$("gateMsg").style.display="block"}
+function gateExit(){closeGate();showHome()}
 
 /* seri filtresi */
 const seriesOf=b=>((b.seri||"").trim())||"Genel";
+const bookNo=b=>{const n=Number(b.kitapNo);return n>0?n:0};
+const seriesLabel=b=>seriesOf(b)+(bookNo(b)?" · "+bookNo(b)+". Kitap":"");
 function renderSeriesFilter(){
   const g=$("seriesFilterGroup"),cats=[ALL,...new Set((KITAPLAR||[]).map(seriesOf))];
   if(!cats.includes(sel))sel=ALL;
@@ -333,7 +358,7 @@ function getProg(id){
   const pg=splitIntoPages(b.bolumler[c].metin||[]);
   return{chapterIndex:c,pageIndex:Math.max(0,Math.min(Number(p.pageIndex)||0,Math.max(0,pg.length-1))),totalPages:Math.max(1,pg.length),total:b.bolumler.length};
 }
-function saveProg(id,c,p){const a=allProg();a[id]={chapterIndex:c,pageIndex:p,updatedAt:Date.now()};localStorage.setItem(PK,JSON.stringify(a))}
+function saveProg(id,c,p){const a=allProg();a[id]={chapterIndex:c,pageIndex:p,updatedAt:Date.now()};try{localStorage.setItem(PK,JSON.stringify(a))}catch(e){}}
 function updatePill(){
   const b=find(curId);if(!b)return;
   const t=b.bolumler.length,f=(pi+1)/Math.max(1,pages.length);
@@ -379,12 +404,12 @@ function init(){
   addEventListener("resize",scrollProg,{passive:true});
   renderPosts();
   showHome(true);
-  if(localStorage.getItem(AK)!=="1")openAgeModal();
 }
 
 /* ana sayfa */
 function renderBooks(){
   const grid=$("booksGrid"),list=(KITAPLAR||[]).filter(b=>sel===ALL||seriesOf(b)===sel);
+  if(sel!==ALL)list.sort((x,y)=>(bookNo(x)||1e9)-(bookNo(y)||1e9));
   $("bookCount").textContent=list.length+" kitap";
   grid.innerHTML="";
   list.forEach((b,idx)=>{
@@ -394,13 +419,14 @@ function renderBooks(){
     wrap.innerHTML=`<article class="card">
       <div class="cover ${img?"has-img":""}" style="--c:${esc(b.kapakRenk||"#2a2f3a")}">
         ${img?`<img src="${esc(img)}" alt="${esc(b.baslik)}" loading="lazy" onerror="this.parentNode.classList.remove('has-img');this.remove()">`:""}
-        <span class="badge">${esc(b.durum)}</span><span class="ct">${esc(b.baslik)}</span><i class="shine"></i>
+        <span class="badge">${esc(b.durum)}</span>${b.yetiskin?'<span class="badge b18">+18</span>':""}<span class="ct">${esc(b.baslik)}</span><i class="shine"></i>
       </div>
       <div class="cbody">
+        <div class="series">${esc(seriesLabel(b))}</div>
         <div class="meta">${esc(b.tur)} · ${b.bolumler.length} bölüm</div>
         <p class="sum">${esc(b.ozet)}</p>
         ${p?`<div class="mini" title="%${pct}"><b style="width:${pct}%"></b></div>`:""}
-        <div class="cfoot"><span>${p?`Kaldığın yer: Böl. ${p.chapterIndex+1} · S.${p.pageIndex+1}`:esc(b.program)}</span>
+        <div class="cfoot">${p?`<span>Kaldığın yer: Böl. ${p.chapterIndex+1} · S.${p.pageIndex+1}</span>`:""}
           ${p?`<button class="btn-continue" onclick="event.stopPropagation();continueBook('${esc(b.id)}')">Devam Et</button>`:`<button onclick="event.stopPropagation();openBook('${esc(b.id)}')">Aç →</button>`}
         </div>
       </div></article>`;
@@ -429,14 +455,16 @@ function showHome(skipScroll){
 
 /* kitap detayı */
 function openBook(id){
-  const b=find(id);if(!b)return;curId=id;show("bookDetailView");
+  const b=find(id);if(!b)return;
+  if(needsGate(b)){guard(b,()=>openBook(id));return}
+  curId=id;show("bookDetailView");
   const box=$("detailCoverBox"),im=$("detailCoverImg"),src=(b.kapakGorsel||"").trim();
   if(src){im.src=src;box.style.display="block";im.onerror=()=>{box.style.display="none"}}else{box.style.display="none"}
   if(!box.dataset.t){tilt(box);box.dataset.t=1}
   const p=getProg(id),cb=$("continueDetailBtn");
   if(p){cb.style.display="inline-flex";cb.textContent=`Kaldığın Yerden Devam Et (Böl. ${p.chapterIndex+1} / S.${p.pageIndex+1})`;cb.onclick=()=>continueBook(id)}else cb.style.display="none";
   $("detailTitle").textContent=b.baslik;
-  $("detailMeta").textContent=`${b.tur} · ${b.durum} · ${b.bolumler.length} bölüm · ${b.program}`;
+  $("detailMeta").textContent=[b.seri&&b.seri.trim()?seriesLabel(b):"",b.tur,b.durum,b.bolumler.length+" bölüm",b.yetiskin?"+18":""].filter(Boolean).join(" · ");
   $("detailSummary").textContent=b.ozet;
   $("startReadingBtn").onclick=()=>openChapter(0,0);
   const list=$("chapterList");
@@ -450,7 +478,11 @@ function openBook(id){
   });
   scrollTo({top:0,behavior:"smooth"});
 }
-function continueBook(id){const p=getProg(id);curId=id;openChapter(p?p.chapterIndex:0,p?p.pageIndex:0)}
+function continueBook(id){
+  const bk=find(id);
+  if(needsGate(bk)){guard(bk,()=>continueBook(id));return}
+  const p=getProg(id);curId=id;openChapter(p?p.chapterIndex:0,p?p.pageIndex:0);
+}
 
 /* okuyucu */
 function formatInline(raw){
@@ -465,6 +497,7 @@ function splitIntoPages(par){
 }
 function openChapter(i,pidx=0){
   const b=find(curId);if(!b||!b.bolumler[i])return;
+  if(needsGate(b)){guard(b,()=>openChapter(i,pidx));return}
   ci=i;pages=splitIntoPages(b.bolumler[i].metin||[]);if(!pages.length)pages=[[""]];
   pi=Math.max(0,Math.min(pidx,pages.length-1));
   renderPage();
